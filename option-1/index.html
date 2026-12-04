@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Time-of-day theme: runs before CSS paints. Same code as assets/js/theme-boot.js -->
+<script>(function(){var d=document.documentElement,pref='auto';try{pref=localStorage.getItem('sg-theme')||'auto'}catch(e){}var q=/[?&]phase=(morning|day|evening|night)\b/.exec(location.search);if(q){pref=q[1];try{localStorage.setItem('sg-theme',q[1])}catch(e){}}function phase(h){return h>=6&&h<11?'morning':h>=11&&h<17?'day':h>=17&&h<20?'evening':'night'}var forced={light:'day',dark:'night',morning:'morning',day:'day',evening:'evening',night:'night'};var p=forced[pref]||phase(new Date().getHours());d.setAttribute('data-phase',p);d.setAttribute('data-mode',p==='morning'||p==='day'?'light':'dark');d.setAttribute('data-pref',pref==='light'||pref==='dark'?pref:'auto');window.sgPhase=phase})();</script>
+<title>Salesforce Consulting Partner | Implementation &amp; Managed Services</title>
+<meta name="description" content="Simpliigence is a leading Salesforce consulting partner offering end-to-end Salesforce implementation services, managed services, and ERP integration. Talk to a Solution Architect today.">
+<meta name="robots" content="noindex, nofollow"><!-- prototype only; Yoast manages this on the live site -->
+<meta name="theme-color" content="#2A63C4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Prototype loads Google Fonts. Live site: self-host Inter + Source Sans Pro as WOFF2 (already done on simpliigence.com). -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Sans+Pro:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h10"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+<symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20c0-2.8-1.7-5.1-4.2-6"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a5 5 0 0 1-.6-10A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5z"/><path d="m2 13 10 5 10-5"/></symbol>
+<symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+<symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></symbol>
+<symbol id="i-yt" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></symbol>
+<symbol id="i-cloudfill" viewBox="0 0 64 44"><circle cx="17" cy="28" r="11"/><circle cx="32" cy="19" r="16"/><circle cx="48" cy="27" r="12"/><rect x="17" y="24" width="31" height="15"/><rect x="6" y="28" width="54" height="11" rx="5.5"/></symbol>
+</defs></svg>
+
+<!-- ================= HEADER ================= -->
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#top" aria-label="Simpliigence home">
+      <img class="l-navy" src="assets/img/logo-color.png" alt="Simpliigence" width="140" height="30">
+      <img class="l-white" src="assets/img/logo-white.png" alt="Simpliigence" width="140" height="30">
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="https://simpliigence.com/expertise/">Expertise <svg class="ico chev" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <div class="mega">
+            <a href="https://simpliigence.com/expertise/enterprise-by-design/"><span class="mi"><svg class="ico"><use href="#i-globe"/></svg></span><span><strong>Enterprise By Design</strong></span></a>
+            <a href="https://simpliigence.com/expertise/concierge-by-design/"><span class="mi"><svg class="ico"><use href="#i-headset"/></svg></span><span><strong>Concierge By Design</strong></span></a>
+            <a href="https://simpliigence.com/expertise/placement-by-design/"><span class="mi"><svg class="ico"><use href="#i-users"/></svg></span><span><strong>Placement By Design</strong></span></a>
+            <a href="https://simpliigence.com/expertise/salesforce-by-design/"><span class="mi"><svg class="ico"><use href="#i-cloud"/></svg></span><span><strong>Salesforce By Design</strong></span></a>
+            <div class="mf"><span>About Simpliigence</span><a class="link" href="https://simpliigence.com/simpliigence-by-design/">Simpliigence By Design <svg class="ico"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </li>
+        <li><a href="https://simpliigence.com/about-simpliigence/">About Simpliigence</a></li>
+        <li><a href="https://simpliigence.com/customers/">Customers</a></li>
+        <li><a href="https://simpliigence.com/insights/">Insights</a></li>
+      </ul>
+    </nav>
+    <div class="hdr-cta">
+      <button class="icon-btn theme-t" type="button" data-theme-toggle aria-label="Theme: automatic by time of day" title="Theme: automatic by time of day">
+        <svg class="ico t-auto" aria-hidden="true"><use href="#i-clock"/></svg>
+        <svg class="ico t-light" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="ico t-dark" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="https://simpliigence.com/talk-to-a-solution-architect/">Talk to a Solution Architect <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <button class="icon-btn" type="button" data-panel-open aria-expanded="false" aria-controls="panel" aria-label="Open menu"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<!-- Off-canvas panel: about + contact (and nav on mobile) -->
+<div class="panel-bg" data-panel-close hidden></div>
+<aside class="panel" id="panel" aria-label="Menu" hidden>
+  <div class="panel-top">
+    <a class="logo" href="#top"><img class="l-navy" src="assets/img/logo-color.png" alt="Simpliigence" width="140" height="30"><img class="l-white" src="assets/img/logo-white.png" alt="Simpliigence" width="140" height="30"></a>
+    <button class="icon-btn" type="button" data-panel-close aria-label="Close menu"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <nav class="nav-mobile" aria-label="Mobile">
+    <ul>
+      <li><a href="https://simpliigence.com/expertise/">Expertise</a></li>
+      <li><a href="https://simpliigence.com/about-simpliigence/">About Simpliigence</a></li>
+      <li><a href="#customers">Customers</a></li>
+      <li><a href="#insights">Insights</a></li>
+    </ul>
+  </nav>
+  <div><h4>About Us</h4><p>We are your partners in innovation; delivering impact today and shaping advantage for tomorrow.</p></div>
+  <div><h4>Contact Info</h4>
+    <ul class="contact">
+      <li><svg class="ico"><use href="#i-pin"/></svg>100 Franklin Square Dr, 4th Floor, Somerset, NJ 08873</li>
+      <li><svg class="ico"><use href="#i-phone"/></svg>+1 (973) 218-4840</li>
+      <li><svg class="ico"><use href="#i-mail"/></svg>bydesign@simpliigence.com</li>
+    </ul>
+  </div>
+  <a class="btn btn-primary" href="https://simpliigence.com/talk-to-a-solution-architect/">Talk to a Solution Architect <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+</aside>
+
+<main id="main">
+
+<!-- ================= 1. HERO ================= -->
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="badge">Architecture-First Accredited Salesforce Consulting Partner</span>
+      <h1>Partners in Innovation, Delivering Outcomes That Matter, <span class="grad">By Design</span></h1>
+      <p class="lede">We help high-growth companies design, implement, and manage scalable Salesforce solutions, with integration, automation, and AI built in from day one.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="https://simpliigence.com/talk-to-a-solution-architect/">Talk to a Solution Architect <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="https://simpliigence.com/expertise/">All Services</a>
+      </div>
+    </div>
+
+    <div class="orbit" aria-label="Our four engagement models">
+      <svg class="rings" viewBox="0 0 600 552" aria-hidden="true">
+        <circle class="ring" cx="300" cy="276" r="120"/>
+        <circle class="ring dash" cx="300" cy="276" r="185"/>
+        <circle class="ring" cx="300" cy="276" r="250"/>
+        <g class="spin"><circle class="dot" cx="300" cy="91" r="5"/><circle class="dot gold" cx="485" cy="276" r="5"/><circle class="dot" cx="115" cy="276" r="4"/><circle class="dot gold" cx="300" cy="461" r="4"/></g>
+        <path class="wire" d="M240 220 C200 180 200 120 175 95"/><path class="flow" d="M240 220 C200 180 200 120 175 95"/>
+        <path class="wire" d="M360 220 C400 180 400 120 425 95"/><path class="flow f2" d="M360 220 C400 180 400 120 425 95"/>
+        <path class="wire" d="M240 332 C200 372 200 432 175 457"/><path class="flow f3" d="M240 332 C200 372 200 432 175 457"/>
+        <path class="wire" d="M360 332 C400 372 400 432 425 457"/><path class="flow f4" d="M360 332 C400 372 400 432 425 457"/>
+      </svg>
+      <div class="hub"><svg class="cloud" viewBox="0 0 64 44" aria-hidden="true"><g fill="currentColor"><circle cx="17" cy="28" r="11"/><circle cx="32" cy="19" r="16"/><circle cx="48" cy="27" r="12"/><rect x="17" y="24" width="31" height="15"/><rect x="6" y="28" width="54" height="11" rx="5.5"/></g></svg></div>
+      <a class="node n1" href="https://simpliigence.com/expertise/enterprise-by-design/"><span class="ni"><svg class="ico"><use href="#i-globe"/></svg></span><span><small>Enterprise</small><strong>By Design</strong></span></a>
+      <a class="node n2" href="https://simpliigence.com/expertise/concierge-by-design/"><span class="ni"><svg class="ico"><use href="#i-headset"/></svg></span><span><small>Concierge</small><strong>By Design</strong></span></a>
+      <a class="node n3" href="https://simpliigence.com/expertise/placement-by-design/"><span class="ni"><svg class="ico"><use href="#i-users"/></svg></span><span><small>Placement</small><strong>By Design</strong></span></a>
+      <a class="node n4" href="https://simpliigence.com/expertise/salesforce-by-design/"><span class="ni"><svg class="ico"><use href="#i-cloud"/></svg></span><span><small>Salesforce</small><strong>By Design</strong></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2. OUR CUSTOMERS DEFINE US ================= -->
+<section class="section alt" id="customers">
+  <div class="wrap cdu">
+    <div class="cdu-copy">
+      <span class="eyebrow">Customers</span>
+      <h2 class="h2">Our Customers <span class="hl">Define Us</span></h2>
+      <p class="lede">Global Enterprises and Local Innovators who prioritize and invest in innovation partner with us to deliver on both strategic priorities and day-to-day operations.</p>
+      <a class="link" href="https://simpliigence.com/customers/">Customers <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="cdu-map" aria-hidden="true">
+      <div class="cm-who"><span><svg class="ico"><use href="#i-globe"/></svg>Global Enterprises</span><span><svg class="ico"><use href="#i-spark"/></svg>Local Innovators</span></div>
+      <div class="cm-hub"><svg class="cloud" viewBox="0 0 64 44"><use href="#i-cloudfill"/></svg></div>
+      <div class="cm-what"><span>Strategic priorities</span><span>Day-to-day operations</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. SALESFORCE SERVICES, BY DESIGN ================= -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="sec-head split">
+      <div>
+        <span class="eyebrow">Expertise</span>
+        <h2 class="h2">Salesforce Services, <span class="hl">By Design</span></h2>
+      </div>
+      <div class="side">
+        <p class="lede">As a leading Salesforce consulting partner, we deliver Salesforce consulting services and Salesforce implementation services through engagement models that reflect how real businesses evolve and scale.</p>
+        <a class="btn btn-ghost btn-sm" href="https://simpliigence.com/expertise/">All Services <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+
+    <div class="svc" data-tabs>
+      <div class="svc-tabs" role="tablist" aria-label="Engagement models" aria-orientation="vertical">
+        <button role="tab" id="st1" aria-selected="true" aria-controls="sp1"><span class="ti"><svg class="ico"><use href="#i-globe"/></svg></span><span><strong>Enterprise <em>By Design</em></strong></span><svg class="ico chev" aria-hidden="true"><use href="#i-right"/></svg></button>
+        <button role="tab" id="st2" aria-selected="false" aria-controls="sp2" tabindex="-1"><span class="ti"><svg class="ico"><use href="#i-headset"/></svg></span><span><strong>Concierge <em>By Design</em></strong></span><svg class="ico chev" aria-hidden="true"><use href="#i-right"/></svg></button>
+        <button role="tab" id="st3" aria-selected="false" aria-controls="sp3" tabindex="-1"><span class="ti"><svg class="ico"><use href="#i-users"/></svg></span><span><strong>Placement <em>By Design</em></strong></span><svg class="ico chev" aria-hidden="true"><use href="#i-right"/></svg></button>
+        <button role="tab" id="st4" aria-selected="false" aria-controls="sp4" tabindex="-1"><span class="ti"><svg class="ico"><use href="#i-cloud"/></svg></span><span><strong>Salesforce <em>By Design</em></strong></span><svg class="ico chev" aria-hidden="true"><use href="#i-right"/></svg></button>
+      </div>
+
+      <div>
+        <article class="svc-panel" role="tabpanel" id="sp1" aria-labelledby="st1">
+          <div class="svc-copy">
+            <span class="eyebrow">Engagement model</span>
+            <h3>Enterprise <em>By Design</em></h3>
+            <p>Go to market faster and manage enterprise complexity with Salesforce implementation services designed for faster turnaround, global scale, and sustained performance. Complementary to your own teams managing Salesforce integration services and Salesforce ERP integration across regions and functions.</p>
+            <a class="link" href="https://simpliigence.com/expertise/enterprise-by-design/">Learn MORE about Enterprise By Design <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc-art" aria-hidden="true"><span class="sa-ring"></span><span class="sa-ring r2"></span><span class="sa-ico"><svg class="ico"><use href="#i-globe"/></svg></span></div>
+        </article>
+
+        <article class="svc-panel" role="tabpanel" id="sp2" aria-labelledby="st2" hidden>
+          <div class="svc-copy">
+            <span class="eyebrow">Engagement model</span>
+            <h3>Concierge <em>By Design</em></h3>
+            <p>Enhance your CRM without overextending your team or compromising quality. Our Salesforce managed services cover strategic planning, system optimization, reporting, and day-to-day operations – end to end.</p>
+            <a class="link" href="https://simpliigence.com/expertise/concierge-by-design/">Learn MORE about Concierge By Design <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc-art" aria-hidden="true"><span class="sa-ring"></span><span class="sa-ring r2"></span><span class="sa-ico"><svg class="ico"><use href="#i-headset"/></svg></span></div>
+        </article>
+
+        <article class="svc-panel" role="tabpanel" id="sp3" aria-labelledby="st3" hidden>
+          <div class="svc-copy">
+            <span class="eyebrow">Engagement model</span>
+            <h3>Placement <em>By Design</em></h3>
+            <p>Access talent exactly when and how you need it, with professionals who understand both technology and your business context. Certified talent deployed with precision. Embedded, fractional, or full-delivery to support mission-critical initiatives.</p>
+            <a class="link" href="https://simpliigence.com/expertise/placement-by-design/">Learn MORE about Placement By Design <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc-art" aria-hidden="true"><span class="sa-ring"></span><span class="sa-ring r2"></span><span class="sa-ico"><svg class="ico"><use href="#i-users"/></svg></span></div>
+        </article>
+
+        <article class="svc-panel" role="tabpanel" id="sp4" aria-labelledby="st4" hidden>
+          <div class="svc-copy">
+            <span class="eyebrow">Engagement model</span>
+            <h3>Salesforce <em>By Design</em></h3>
+            <p>Transform your business with our Salesforce implementation services and architecture expertise that evolves with your ambitions. A trusted Salesforce implementation partner that designs for speed and focus — backed by end-to-end Salesforce integration services capabilities.</p>
+            <a class="link" href="https://simpliigence.com/expertise/salesforce-by-design/">Learn MORE about Salesforce By Design <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="svc-art" aria-hidden="true"><span class="sa-ring"></span><span class="sa-ring r2"></span><span class="sa-ico"><svg class="ico"><use href="#i-cloud"/></svg></span></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. OUR VALUED CLIENTS ================= -->
+<section class="clients alt" aria-label="Our valued clients">
+  <div class="wrap">
+    <div class="clients-head"><h2 class="cl-h">Our Valued Clients</h2></div>
+    <ul class="logo-wall">
+      <li><img src="assets/img/clients/Sumedco-Logo-3f2553f5.webp" alt="Sumedco" loading="lazy"></li>
+      <li><img src="assets/img/clients/SMS-MAGIC-logo-c446720d.webp" alt="SMS-Magic" loading="lazy"></li>
+      <li><img src="assets/img/clients/Integrity-Logo-274265f8.webp" alt="Integrity" loading="lazy"></li>
+      <li><img src="assets/img/clients/DomiKnow-Logo-fbda7c50.webp" alt="dominKnow" loading="lazy"></li>
+      <li><img src="assets/img/clients/Above_all_logo-1a8e76d7.webp" alt="Above All" loading="lazy"></li>
+      <li><img src="assets/img/clients/Clarasys-logo-97112f0e.webp" alt="Clarasys" loading="lazy"></li>
+      <li><img src="assets/img/clients/Ultimate-Ventures-Logo-979dc561.webp" alt="Ultimate Ventures" loading="lazy"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 5. SIMPLIIGENCE BY DESIGN ================= -->
+<section class="section" id="by-design">
+  <div class="wrap sbd">
+    <div class="sbd-copy">
+      <span class="eyebrow">Simpliigence By Design</span>
+      <h2 class="h2">We believe innovation is most powerful when it’s <span class="hl">intentional.</span></h2>
+      <p class="lede">Each engagement is tailored to reflect the rhythm of delivery. From initial planning, solution design, implementation, to long-term evolution.</p>
+      <a class="btn btn-ghost" href="https://simpliigence.com/simpliigence-by-design/">Simpliigence By Design <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="rhythm">
+      <div class="rhythm-head"><small>The rhythm of delivery</small><span class="cl"><svg class="cloud" viewBox="0 0 64 44" aria-hidden="true"><g fill="currentColor"><circle cx="17" cy="28" r="11"/><circle cx="32" cy="19" r="16"/><circle cx="48" cy="27" r="12"/><rect x="17" y="24" width="31" height="15"/><rect x="6" y="28" width="54" height="11" rx="5.5"/></g></svg></span></div>
+      <ol class="beats">
+        <li class="beat done"><span class="n">01</span><div><h3>Initial planning</h3></div></li>
+        <li class="beat done"><span class="n">02</span><div><h3>Solution design</h3></div></li>
+        <li class="beat now"><span class="n">03</span><div><h3>Implementation</h3></div></li>
+        <li class="beat"><span class="n">04</span><div><h3>Long-term evolution</h3></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6. DEEP EXPERTISE ================= -->
+<section class="section alt" id="expertise">
+  <div class="wrap dx">
+    <div class="dx-copy">
+      <span class="eyebrow">Deep Expertise</span>
+      <h2 class="h2">Driving the <span class="hl">Salesforce Economy</span></h2>
+      <a class="btn btn-primary" href="https://simpliigence.com/about-simpliigence/">About Simpliigence <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="dx-grid">
+      <article class="dx-card"><span class="di"><svg class="ico"><use href="#i-layers"/></svg></span><h3>Cross-industry delivery</h3><p>Enterprises + Growth Business + Small &amp; Medium</p></article>
+      <article class="dx-card"><span class="di"><svg class="ico"><use href="#i-badge"/></svg></span><h3>Certified teams</h3><p>Across major platforms &amp; Salesforce ecosystems</p></article>
+      <article class="dx-card"><span class="di"><svg class="ico"><use href="#i-target"/></svg></span><h3>Outcome focused</h3><p>Speed, adoption, and sustained value</p></article>
+      <article class="dx-card feature"><span class="di"><svg class="ico"><use href="#i-globe"/></svg></span><h3>Global delivery model</h3><div class="stat"><b>24x7x365</b><span>support</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 7. ALL INSIGHTS ================= -->
+<section class="section" id="insights">
+  <div class="wrap">
+    <div class="sec-head split">
+      <div>
+        <span class="eyebrow">Insights</span>
+        <h2 class="h2">All <span class="hl">Insights</span></h2>
+      </div>
+      <p class="lede">Clarity begins with the right questions. The most forward-looking organizations design and adopt.</p>
+    </div>
+    <div data-carousel>
+      <div class="ins-bar">
+        <div class="topics" aria-label="Topics">
+          <button type="button" aria-pressed="true"><i></i>Finding strategic talent.</button>
+          <button type="button" aria-pressed="false"><i></i>Designing for value at enterprise Scale.</button>
+          <button type="button" aria-pressed="false"><i></i>Structuring the Salesforce platform for adoption and insight.</button>
+        </div>
+        <div class="car-nav">
+          <button type="button" data-prev aria-label="Previous articles"><svg class="ico"><use href="#i-left"/></svg></button>
+          <button type="button" data-next aria-label="Next articles"><svg class="ico"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+      <div class="track" tabindex="0" aria-label="Latest insights">
+        <a class="post" href="https://simpliigence.com/agentforce-architecture-before-deployment/"><div class="th"><img src="assets/img/insights/Agentforce-architecture-768x432.webp" alt="" width="768" height="432" loading="lazy"></div><div class="pb"><div class="meta"><span>Dec 2, 2026</span></div><h3>Agentforce Architecture: What IT Leaders Need to Consider Before Deployment</h3><span class="link">Read more <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+        <a class="post" href="https://simpliigence.com/are-your-most-valuable-commercial-relationships-trapped-in-unstructured-data/"><div class="th"><img src="assets/img/insights/Commercial-Relationship-Management-768x432.webp" alt="" width="768" height="432" loading="lazy"></div><div class="pb"><div class="meta"><span>Sep 10, 2026</span></div><h3>Are Your Most Valuable Commercial Relationships Trapped in Unstructured Data?</h3><span class="link">Read more <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+        <a class="post" href="https://simpliigence.com/agentforce-strategy-enterprise-salesforce/"><div class="th"><img src="assets/img/insights/Agentforce-Strategy-for-Enterprise-Salesforce-768x432.webp" alt="" width="768" height="432" loading="lazy"></div><div class="pb"><div class="meta"><span>Sep 2, 2026</span></div><h3>How to Build an Agentforce Strategy for Enterprise Salesforce</h3><span class="link">Read more <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+        <a class="post" href="https://simpliigence.com/ai-readiness-maturity-model-for-manufacturing/"><div class="th"><img src="assets/img/insights/AI-Readiness-Maturity-Model-for-Manufacturing-768x432.webp" alt="" width="768" height="432" loading="lazy"></div><div class="pb"><div class="meta"><span>May 15, 2026</span></div><h3>The AI Readiness Maturity Model for Manufacturing</h3><span class="link">Read more <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+        <a class="post" href="https://simpliigence.com/financial-impact-framework-for-manufacturing-operations/"><div class="th"><img src="assets/img/insights/operational-structure-and-financial-performance-768x432.webp" alt="" width="768" height="432" loading="lazy"></div><div class="pb"><div class="meta"><span>May 14, 2026</span></div><h3>The Financial Impact Framework: How Operational Structure Drives Business Outcomes</h3><span class="link">Read more <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+        <a class="post" href="https://simpliigence.com/ai-readiness-in-manufacturing/"><div class="th"><img src="assets/img/insights/The-AI-Readiness-Gap-in-Manufacturing-768x432.webp" alt="" width="768" height="432" loading="lazy"></div><div class="pb"><div class="meta"><span>May 14, 2026</span></div><h3>The AI Readiness Gap in Manufacturing: Why Structured Operations Unlock Real Value</h3><span class="link">Read more <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+        <a class="post" href="https://simpliigence.com/salesforce-for-financial-operations/"><div class="th"><img src="assets/img/insights/Salesforce-for-Financial-Operations-768x432.webp" alt="" width="768" height="432" loading="lazy"></div><div class="pb"><div class="meta"><span>Mar 31, 2026</span></div><h3>Designing Salesforce for Financial Operations: Why Architecture Matters</h3><span class="link">Read more <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 8. CLOSING BAND ================= -->
+<section class="wrap" id="contact">
+  <div class="band">
+    <div>
+      <h2>Partners in Innovation, Delivering Outcomes That Matter, By Design</h2>
+    </div>
+    <div class="band-cta">
+      <a class="btn btn-white" href="https://simpliigence.com/talk-to-a-solution-architect/">Talk to a Solution Architect <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div class="about">
+        <a class="logo" href="#top"><img class="l-navy" src="assets/img/logo-color.png" alt="Simpliigence" width="140" height="30"><img class="l-white" src="assets/img/logo-white.png" alt="Simpliigence" width="140" height="30"></a>
+        <p class="ftr-tag">By Design.</p>
+        <p>We are your partners in innovation; delivering impact today and shaping advantage for tomorrow.</p>
+        <div class="social"><a class="icon-btn" href="https://www.linkedin.com/company/simpliigence/" aria-label="LinkedIn"><svg class="ico"><use href="#i-in"/></svg></a><a class="icon-btn" href="https://www.youtube.com/@Simpliigence" aria-label="YouTube"><svg class="ico"><use href="#i-yt"/></svg></a></div>
+      </div>
+      <div><h4>Quick Links</h4><ul><li><a href="https://simpliigence.com/about-simpliigence/">About Us</a></li><li><a href="https://simpliigence.com/customers/">Customers</a></li><li><a href="https://simpliigence.com/insights/">Insights</a></li><li><a href="#">Careers</a></li><li><a href="https://simpliigence.com/privacy-policy/">Privacy Policy</a></li><li><a href="https://simpliigence.com/talk-to-a-solution-architect/">Talk to a Solution Architect</a></li></ul></div>
+      <div><h4>Our Services</h4><ul><li><a href="https://simpliigence.com/expertise/enterprise-by-design/">Enterprise By Design</a></li><li><a href="https://simpliigence.com/expertise/concierge-by-design/">Concierge By Design</a></li><li><a href="https://simpliigence.com/expertise/salesforce-by-design/">Salesforce By Design</a></li><li><a href="https://simpliigence.com/expertise/placement-by-design/">Placement By Design</a></li></ul></div>
+      <div><h4>Contact Us</h4><ul class="contact"><li><svg class="ico"><use href="#i-phone"/></svg>+1 (973) 218-4840 (USA)</li><li><svg class="ico"><use href="#i-phone"/></svg>+1 (548) 325-8910 (CA)</li><li><svg class="ico"><use href="#i-mail"/></svg>bydesign@simpliigence.com</li></ul></div>
+    </div>
+    <svg class="ftr-word" viewBox="0 0 1200 215" aria-hidden="true"><text x="0" y="158" textLength="1196" lengthAdjust="spacingAndGlyphs">Simpliigence</text></svg>
+    <div class="ftr-bottom">
+      <span>© <span id="year">2026</span> Simpliigence. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

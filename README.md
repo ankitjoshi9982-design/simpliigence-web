@@ -1,6 +1,6 @@
 # Simpliigence website: homepage layout
 
-Homepage layout for the simpliigence.com redesign. It is a static HTML/CSS/JS
+Homepage layout for the simpliigence.com redesign. Two options: **Option 2** is in the repo root, and **Option 1** is in `option-1/`. Screenshots of each are in `previews/option-1/` and `previews/option-2/`.
 prototype that maps one-to-one onto Elementor containers, so it can be reviewed
 in a browser first and then rebuilt in WordPress + Elementor.
 

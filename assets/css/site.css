@@ -370,10 +370,6 @@ html[data-phase="night"] .ftr { border-top: 1px solid #282828; }
 .ftr-word { width: 100%; height: auto; margin: 64px 0 0; }
 .ftr-word text { font: 700 190px var(--f-head); letter-spacing: -.04em; fill: #73A1E2; opacity: .1; }
 .ftr-bot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 24px; border-top: 1px solid rgba(165, 183, 211, .15); font-size: .9375rem; }
-.phase-note { display: inline-flex; align-items: center; gap: 8px; }
-.phase-note .ico { width: 16px; height: 16px; }
-.phase-note [class^="pn-"] { display: none; }
-html[data-phase="morning"] .pn-morning, html[data-phase="day"] .pn-day, html[data-phase="evening"] .pn-evening, html[data-phase="night"] .pn-night { display: inline !important; }
 
 /* ---------- 13. Responsive ---------- */
 @media (max-width: 1080px) {
