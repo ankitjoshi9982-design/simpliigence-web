@@ -37,17 +37,25 @@
   function onScroll() { if (hdr) hdr.classList.toggle('scrolled', w.scrollY > 8); }
   w.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-  /* ---------- mobile menu ---------- */
-  var menuBtn = d.querySelector('[data-menu]'), drawer = d.getElementById('drawer');
-  if (menuBtn && drawer) {
-    menuBtn.addEventListener('click', function () {
-      var open = menuBtn.getAttribute('aria-expanded') === 'true';
-      menuBtn.setAttribute('aria-expanded', String(!open));
-      drawer.hidden = open;
-      d.body.classList.toggle('lock', !open);
-    });
-    $$('a', drawer).forEach(function (a) { a.addEventListener('click', function () { menuBtn.click(); }); });
+  /* ---------- off-canvas panel (about + contact; nav on mobile) ---------- */
+  var openBtn = d.querySelector('[data-panel-open]'), panel = d.getElementById('panel'), bg = d.querySelector('.panel-bg');
+  function setPanel(open) {
+    if (!panel) return;
+    panel.hidden = !open; if (bg) bg.hidden = !open;
+    if (openBtn) openBtn.setAttribute('aria-expanded', String(open));
+    d.body.classList.toggle('lock', open);
+    if (open) { var c = panel.querySelector('[data-panel-close]'); if (c) c.focus(); } else if (openBtn) openBtn.focus();
   }
+  if (openBtn) openBtn.addEventListener('click', function () { setPanel(true); });
+  $$('[data-panel-close]').forEach(function (b) { b.addEventListener('click', function () { setPanel(false); }); });
+  if (panel) $$('a', panel).forEach(function (a) { a.addEventListener('click', function () { setPanel(false); }); });
+  d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && panel && !panel.hidden) setPanel(false); });
+
+  /* ---------- insight topic chips (visual filter state) ---------- */
+  $$('.topics').forEach(function (g) {
+    var bs = $$('button', g);
+    bs.forEach(function (b) { b.addEventListener('click', function () { bs.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); }); });
+  });
 
   /* ---------- tabs (services + hero blueprint) ---------- */
   $$('[data-tabs]').forEach(function (group) {
@@ -75,7 +83,7 @@
   /* ---------- testimonial carousel buttons (native scroll-snap underneath) ---------- */
   $$('[data-carousel]').forEach(function (c) {
     var track = c.querySelector('.track');
-    function step(dir) { var card = track.querySelector('.quote'); var dx = card ? card.getBoundingClientRect().width + 20 : 320; track.scrollBy({ left: dir * dx, behavior: reduce ? 'auto' : 'smooth' }); }
+    function step(dir) { var card = track.querySelector('.post'); var dx = card ? card.getBoundingClientRect().width + 24 : 320; track.scrollBy({ left: dir * dx, behavior: reduce ? 'auto' : 'smooth' }); }
     $$('[data-prev]', c).forEach(function (b) { b.addEventListener('click', function () { step(-1); }); });
     $$('[data-next]', c).forEach(function (b) { b.addEventListener('click', function () { step(1); }); });
     track.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });

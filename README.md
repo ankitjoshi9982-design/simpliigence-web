@@ -50,28 +50,26 @@ This works the same way as the simpliigence-AI site.
 
 ## Homepage sections
 
-1. Announcement bar
-2. Sticky header with a Services mega-menu, theme toggle and "Talk to an Architect" button; drawer menu on mobile
-3. Hero: headline, two buttons, rating, and an interactive programme card (Implement / Integrate / Automate / Run tabs with an animated integration diagram)
-4. Scrolling client-logo strip
-5. Stats band with count-up numbers
-6. Services: the four engagement models (Implementation, Enterprise Programs, Managed Services, Certified Talent) as tabs, each with outcome and "best for"
-7. Capabilities bento grid, including an AI agent chat example
-8. "Rhythm of delivery": four-step process timeline
-9. Industries: six cards
-10. Customers: featured case study, testimonial carousel and credential badges
-11. Why us: comparison against a typical partner
-12. Insights: three article cards
-13. FAQ accordion (also outputs FAQ schema)
-14. Closing call to action with a short form
-15. Footer
+The section order follows the current simpliigence.com homepage. Each section has a new design.
+
+1. Header: logo, Expertise mega-menu (the four "By Design" models), Simpliigence By Design, Customers, Insights, a theme toggle, "Talk to a Solution Architect", and a menu button that opens an about and contact panel
+2. Hero: badge, H1, two buttons, three proof numbers, and an animated orbit of the four engagement models around the brand cloud
+3. Our customers define us: intro, three stats and a featured client story card
+4. Salesforce services, by design: the four engagement models as tabs, each with checkpoints and a live-status visual
+5. Our valued clients: logo wall
+6. Simpliigence By Design: "intentional innovation" copy with four pillars, plus the rhythm-of-delivery timeline
+7. Deep expertise, Driving the Salesforce economy: four cards with numbers and an About button
+8. All insights: topic chips and a carousel of article cards
+9. Closing banner with call-to-action buttons
+10. Footer: quick links, services, contact, socials and an outlined wordmark
+
+Brand colours and fonts are listed in `BRAND.md`.
 
 ## What this improves over the current homepage
 
-- **Light by day, dark by night**, instead of always dark.
-- **Service names say what they are.** "Salesforce Implementation" leads, and the "… By Design" name becomes a label underneath.
+- **Light by day, dark by night**, instead of always dark, using only the brand palette.
+- **Same sections, stronger proof.** "Our customers define us" now has numbers and a client story, where the live page has a heading and one line of text.
+- **Each engagement model shows what it delivers:** checkpoints and a small status visual, instead of a paragraph and an abstract graphic.
 - **Every section is visible without scrolling animations.** On the live site, sections below the hero render blank until a scroll animation runs.
-- **Real proof:** numbers, a case study with results, testimonials, credentials and a comparison table. The live homepage has client logos only.
-- **Adds industries and an FAQ**, which give search engines more to rank.
-- **The H1 is not repeated as an H2** in the closing banner.
+- **The H1 is not repeated** as the closing banner heading.
 - **No jQuery.** The behaviour is about 4 KB of vanilla JS.
