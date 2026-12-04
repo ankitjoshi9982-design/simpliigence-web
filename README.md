@@ -4,7 +4,7 @@ Homepage layout for the simpliigence.com redesign. It is a static HTML/CSS/JS
 prototype that maps one-to-one onto Elementor containers, so it can be reviewed
 in a browser first and then rebuilt in WordPress + Elementor.
 
-**All copy, numbers, client names and contact details are placeholders.**
+**All copy, links, client logos and insight images are taken from the live simpliigence.com homepage.** Only the layout and visual design are new.
 
 | Path | What it is |
 | --- | --- |
@@ -48,20 +48,20 @@ This works the same way as the simpliigence-AI site.
 - If JavaScript is off, the page follows the visitor's operating-system light/dark setting.
 - The current phase is named in the footer ("Evening theme · follows your local time").
 
-## Homepage sections
+## Homepage sections (v3)
 
-The section order follows the current simpliigence.com homepage. Each section has a new design.
+The section order and the text match the current simpliigence.com homepage.
 
-1. Header: logo, Expertise mega-menu (the four "By Design" models), Simpliigence By Design, Customers, Insights, a theme toggle, "Talk to a Solution Architect", and a menu button that opens an about and contact panel
-2. Hero: badge, H1, two buttons, three proof numbers, and an animated orbit of the four engagement models around the brand cloud
-3. Our customers define us: intro, three stats and a featured client story card
-4. Salesforce services, by design: the four engagement models as tabs, each with checkpoints and a live-status visual
-5. Our valued clients: logo wall
-6. Simpliigence By Design: "intentional innovation" copy with four pillars, plus the rhythm-of-delivery timeline
-7. Deep expertise, Driving the Salesforce economy: four cards with numbers and an About button
-8. All insights: topic chips and a carousel of article cards
-9. Closing banner with call-to-action buttons
-10. Footer: quick links, services, contact, socials and an outlined wordmark
+1. **Header:** logo, Expertise and About Simpliigence dropdowns, Customers, Insights, a theme toggle, "Talk to a Solution Architect", and a menu that opens the About Us and Contact Info panel
+2. **Hero:** centred headline over a soft blueprint grid, two buttons, and a "blueprint" panel that connects the four By Design models to one Salesforce core, with the rhythm-of-delivery steps underneath
+3. **Our Customers Define Us:** one large editorial statement
+4. **Salesforce Services, By Design:** sticky intro on the left; the four engagement models as numbered cards on the right, all visible (no tabs, so all of the text is crawlable)
+5. **Our Valued Clients:** a monochrome logo marquee that follows the theme
+6. **Simpliigence By Design:** a deep brand-blue band with the "intentional" statement and a four-step timeline for the rhythm of delivery
+7. **Deep Expertise, Driving the Salesforce Economy:** a bento grid of the four proof points
+8. **All Insights:** topic chips, one featured article and the next four in a list
+9. **Closing call to action:** a brand-blue panel with a gold button
+10. **Footer:** quick links, services, contact, socials and a large "By Design." wordmark
 
 Brand colours and fonts are listed in `BRAND.md`.
 
