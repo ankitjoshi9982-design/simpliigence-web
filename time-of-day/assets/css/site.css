@@ -433,3 +433,6 @@ html[data-phase="night"] .ftr { border-top: 1px solid #282828; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* footer: big wordmark removed, keep space above the bottom bar */
+.ftr-grid { margin-bottom: 56px; }
