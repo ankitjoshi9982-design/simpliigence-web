@@ -1,0 +1,305 @@
+{
+ "version": "0.4",
+ "title": "Simpliigence – Customers",
+ "type": "page",
+ "page_settings": {
+  "template": "elementor_header_footer",
+  "hide_title": "yes"
+ },
+ "content": [
+  {
+   "id": "1c8e8c6",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx phero",
+    "html_tag": "section",
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "bff65f5",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class=\"ph-sky\" aria-hidden=\"true\"><span class=\"ph-glow\"></span></div>",
+      "_title": "Sky"
+     },
+     "elements": []
+    },
+    {
+     "id": "6afcb8c",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap ph-in"
+     },
+     "elements": [
+      {
+       "id": "3904dec",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><span aria-current=\"page\">Customers</span></li></ol></nav>",
+        "_title": "Breadcrumbs"
+       },
+       "elements": []
+      },
+      {
+       "id": "2e8c9e5",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Customers",
+        "header_size": "p",
+        "_css_classes": "eyebrow tx"
+       },
+       "elements": []
+      },
+      {
+       "id": "3d84fb5",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Our Customers Define Us",
+        "header_size": "h1",
+        "_css_classes": "ph-h1"
+       },
+       "elements": []
+      },
+      {
+       "id": "c48cf8e",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>We're a Margin &amp; Commercial Operations Infrastructure Partner; not simply a Salesforce integrator. We fix the fragmented layer between ERP, CRM and manual workflows.</p>",
+        "_css_classes": "ph-lede"
+       },
+       "elements": []
+      },
+      {
+       "id": "dd485ec",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"ctas\"><a class=\"btn btn-primary btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a></div>",
+        "_title": "Buttons"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "86f904e",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Our Valued Clients"
+   },
+   "elements": [
+    {
+     "id": "78fb744",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "477e045",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "2c6de29",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "8303a8f",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Our Valued Clients",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "9a789bc",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<ul class=\"logo-grid\"><li><img src=\"/wp-content/uploads/2026/12/Qu_Data_Centres_Logo.webp\" alt=\"QuData\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Clarasys-Logo.webp\" alt=\"Clarasys\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Ultimate-Ventures-Logo.webp\" alt=\"Ultimate Ventures\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Sumedco-Logo.webp\" alt=\"Sumedco\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Above_All_Logo.webp\" alt=\"Above All Roofing & Exteriors\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Cool-Air-Logo.webp\" alt=\"Cool Air\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Acuty_Analytics_logo.webp\" alt=\"Acuity Analytics\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Carrier_Logo.webp\" alt=\"Carrier\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Copeland_Logo.webp\" alt=\"Copeland\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Orange-Capital-Partners-Logo.webp\" alt=\"Orange Capital Partners\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Randstad_Logo.webp\" alt=\"Randstad\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/SnapOn_Logo.webp\" alt=\"Snap-on\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Merkle_Logo.webp\" alt=\"Merkle\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Elite-Recreational-Finance-Logo.webp\" alt=\"Elite Recreational Finance\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/KKR_Logo.webp\" alt=\"KKR\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Lloyds_List_Intelligence_Logo.webp\" alt=\"Lloyd's List Intelligence\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/ORS_Nasco_Logo.webp\" alt=\"ORS Nasco\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Paprima_Logo.webp\" alt=\"Paprima\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Pontil_Drilling_Logo.webp\" alt=\"Pontil Drilling\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Protectolite_Composite_Logo.webp\" alt=\"Protectolite Composites\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/SMS_Magic_Logo.webp\" alt=\"SMS-Magic\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Solarkal_Logo.webp\" alt=\"SolarKal\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Whitemore_Logo.webp\" alt=\"Whitmore\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Zinnia_Logo.webp\" alt=\"Zinnia\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/Integrity-Together-Logo.webp\" alt=\"Integrity\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/DominKnow-Logo.webp\" alt=\"dominKnow\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li><li><img src=\"/wp-content/uploads/2026/12/IDFC_First_Bank_Logo.webp\" alt=\"IDFC First Bank\" width=\"400\" height=\"200\" loading=lazy decoding=\"async\"></li></ul>",
+        "_title": "Client logos"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "679aa63",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec sec-alt",
+    "html_tag": "section",
+    "_title": "Testimonials"
+   },
+   "elements": [
+    {
+     "id": "a365ffa",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "d3e234b",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "c6b6273",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "b021183",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "In their words",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "911eb37",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "What our customers say",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "bfa1883",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"quotes\"><figure class=\"quote\"><svg class=\"q-ic\" aria-hidden=\"true\"><use href=\"#i-quote\"/></svg><blockquote><p>Simpliigence delivered our Salesforce Sales Cloud implementation to go-live on schedule, including a complex build and a sizeable data migration. The team was responsive, collaborative and closely engaged through hypercare, working through issues with us rather than around us. We're continuing with them for ongoing support and would recommend them.</p></blockquote><figcaption><span class=\"q-av\">GO</span><span><b>George Oloyede</b><small>Project Manager, QuData</small></span></figcaption></figure><figure class=\"quote\"><svg class=\"q-ic\" aria-hidden=\"true\"><use href=\"#i-quote\"/></svg><blockquote><p>Simpliigence took the time to understand our business and customized Salesforce to fit our needs in a practical, cost-effective way. What stood out most was their responsiveness, personal attention, and ability to deliver solutions without unnecessary complexity. We continue to work with them and would confidently recommend Simpliigence to any organization looking for a trusted Salesforce partner.</p></blockquote><figcaption><span class=\"q-av\">DB</span><span><b>David Balkan</b><small>CEO - Balkan Sewer And Water Main Service</small></span></figcaption></figure><figure class=\"quote\"><svg class=\"q-ic\" aria-hidden=\"true\"><use href=\"#i-quote\"/></svg><blockquote><p>Implementing Salesforce is a large project, we built out lead capture, sales, project management, and field service all in one platform, so having a partner that is responsive and constantly engages feedback is critical for success. The Simpliigence team brought constant positive energy throughout the project and was willing and able to solve problems as they arose. Simply put, they did what they said they would do.</p></blockquote><figcaption><span class=\"q-av\">LN</span><span><b>Lars Nicholson</b><small>Owner / General Manager - Above All Roofing &amp; Exteriors</small></span></figcaption></figure><figure class=\"quote\"><svg class=\"q-ic\" aria-hidden=\"true\"><use href=\"#i-quote\"/></svg><blockquote><p>We appreciated that Simpliigence utilized Salesforce's out-of-the-box features wherever possible and limited custom code, allowing for easier adjustments later on.</p></blockquote><figcaption><span class=\"q-av\">PS</span><span><b>Paul Schneider</b><small>PhD, Senior VP, Business Development - dominKnow</small></span></figcaption></figure></div>",
+        "_title": "Testimonials"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "74f44c6",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec cta-sec",
+    "html_tag": "section",
+    "_title": "Call to action"
+   },
+   "elements": [
+    {
+     "id": "27d9696",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "f7b09f8",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx cta"
+       },
+       "elements": [
+        {
+         "id": "71fe53b",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<svg class=\"cta-cloud\" aria-hidden=\"true\"><use href=\"#i-cloudfill\"/></svg>",
+          "_title": "Cloud"
+         },
+         "elements": []
+        },
+        {
+         "id": "5ea9917",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Build What Matters, By Design.",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "02b744d",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-gold btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+[
+ {
+  "path": "/",
+  "title": "Salesforce Consulting & Managed Services | Simpliigence",
+  "desc": "Simpliigence is a Salesforce consulting partner for implementation, managed services and ERP integration. Talk to a Solution Architect today."
+ },
+ {
+  "path": "/expertise/",
+  "title": "Salesforce Industry Solutions & Expertise | Simpliigence",
+  "desc": "Salesforce industry solutions for construction, manufacturing and financial services, from Revenue Cloud consulting to managed services."
+ },
+ {
+  "path": "/expertise/enterprise-by-design/",
+  "title": "Enterprise Salesforce Consulting | Enterprise By Design",
+  "desc": "Enterprise Salesforce consulting for global organizations: digital transformation, system modernization, data governance and AI readiness."
+ },
+ {
+  "path": "/expertise/concierge-by-design/",
+  "title": "Salesforce Managed Services | Concierge By Design",
+  "desc": "Flexible Salesforce managed services from $99/hour: embedded consultants, a fractional Salesforce architect and ongoing platform optimization."
+ },
+ {
+  "path": "/expertise/salesforce-by-design/",
+  "title": "Salesforce Implementation Partner | Salesforce By Design",
+  "desc": "Salesforce implementation partner for growth-stage and mid-market companies: customization, integration, data migration and project management."
+ },
+ {
+  "path": "/expertise/placement-by-design/",
+  "title": "Enterprise IT Staffing for AI, Cloud & Engineering Talent",
+  "desc": "Pre-vetted AI/ML, .NET, Java, cloud, security and Salesforce talent on contract, contract-to-hire or direct hire. Shortlists in 48 to 72 hours."
+ },
+ {
+  "path": "/simpliigence-by-design/",
+  "title": "Salesforce Architecture Consulting | Simpliigence By Design",
+  "desc": "The Simpliigence By Design approach to Salesforce architecture consulting: scalable platforms designed around how your business operates."
+ },
+ {
+  "path": "/about-simpliigence/",
+  "title": "About Simpliigence | Salesforce Consulting Company",
+  "desc": "Learn about Simpliigence, a Salesforce consulting company helping enterprises design scalable platforms through architecture-first thinking."
+ },
+ {
+  "path": "/customers/",
+  "title": "Customers | Salesforce Consulting Client Success",
+  "desc": "See how organizations partner with Simpliigence to design, implement and run scalable Salesforce platforms, in their own words."
+ },
+ {
+  "path": "/insights/",
+  "title": "Salesforce Insights & Articles | Simpliigence",
+  "desc": "Explore insights on Salesforce architecture, integrations, enterprise operations, and platform design from the Simpliigence team."
+ },
+ {
+  "path": "/talk-to-a-solution-architect/",
+  "title": "Talk to a Salesforce Solution Architect | Simpliigence",
+  "desc": "Connect with a Salesforce consulting partner to discuss architecture, integrations, and managed services for your enterprise platform."
+ },
+ {
+  "path": "/privacy-policy/",
+  "title": "Privacy Policy | Simpliigence",
+  "desc": "How Simpliigence collects, uses, shares and protects your personal data, and the rights you have over your information."
+ },
+ {
+  "path": "/salesforce-and-quickbooks-integration/",
+  "title": "Salesforce and QuickBooks Integration for SMBs",
+  "desc": "Salesforce and QuickBooks integration for SMBs: streamline your workflow and free up valuable time to focus on growing your business."
+ },
+ {
+  "path": "/salesforce-consulting-partner/",
+  "title": "How to Choose the Best Salesforce Consulting Partner",
+  "desc": "Find the best Salesforce consulting partner to maximize your investment with expert implementation, customization & ongoing business support."
+ },
+ {
+  "path": "/salesforce-servicecloud/",
+  "title": "Salesforce Service Cloud: Enhance Customer Support",
+  "desc": "Salesforce Service Cloud enhances customer support with automation, AI insights, and seamless case management for improved service efficiency."
+ },
+ {
+  "path": "/construction-operations-management-operational-control/",
+  "title": "Salesforce for Construction: Keep Operational Control",
+  "desc": "Salesforce for construction companies: how structured CRM design solves the coordination problems that slow scaling contractors and trades."
+ },
+ {
+  "path": "/salesforce-managed-services-for-enterprise/",
+  "title": "Salesforce Managed Services for Enterprise Stability",
+  "desc": "As Salesforce becomes core to operations, stability depends on governance. See how enterprises use managed services to stay reliable."
+ },
+ {
+  "path": "/salesforce-for-financial-operations/",
+  "title": "Salesforce for Financial Operations: Architecture Matters",
+  "desc": "Salesforce for financial operations needs strong architecture to manage the revenue lifecycle, integrations and automation, and to scale reporting."
+ },
+ {
+  "path": "/ai-readiness-in-manufacturing/",
+  "title": "AI Readiness in Manufacturing: Structured Operations",
+  "desc": "How structured operations, connected systems and AI readiness help manufacturers improve revenue predictability, margins and efficiency."
+ },
+ {
+  "path": "/financial-impact-framework-for-manufacturing-operations/",
+  "title": "Financial Impact Framework for Manufacturing Operations",
+  "desc": "How the financial impact framework for manufacturing operations improves revenue predictability, margin performance, and operational efficiency."
+ },
+ {
+  "path": "/are-your-most-valuable-commercial-relationships-trapped-in-unstructured-data/",
+  "title": "Commercial Relationships Trapped in Unstructured Data?",
+  "desc": "How intentional commercial-data design connects Sales, Delivery, Service and Finance, improves financial outcomes and prepares you for AI."
+ },
+ {
+  "path": "/agentforce-strategy-enterprise-salesforce/",
+  "title": "Agentforce Strategy for Enterprise Salesforce: A Guide",
+  "desc": "How to build an Agentforce strategy for enterprise Salesforce: data readiness, architecture, AI agents and scalable automation best practices."
+ },
+ {
+  "path": "/agentforce-architecture-before-deployment/",
+  "title": "Agentforce Architecture: A Guide for IT Leaders",
+  "desc": "Agentforce deployment depends on more than agent configuration. How IT leaders design the data, integration, security and governance foundation."
+ }
+]

@@ -1,0 +1,131 @@
+{
+ "version": "0.4",
+ "title": "Simpliigence – Privacy Policy",
+ "type": "page",
+ "page_settings": {
+  "template": "elementor_header_footer",
+  "hide_title": "yes"
+ },
+ "content": [
+  {
+   "id": "8e76f19",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx phero",
+    "html_tag": "section",
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "20269e0",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class=\"ph-sky\" aria-hidden=\"true\"><span class=\"ph-glow\"></span></div>",
+      "_title": "Sky"
+     },
+     "elements": []
+    },
+    {
+     "id": "f042d4e",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap ph-in"
+     },
+     "elements": [
+      {
+       "id": "6a22ac0",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><span aria-current=\"page\">Privacy Policy</span></li></ol></nav>",
+        "_title": "Breadcrumbs"
+       },
+       "elements": []
+      },
+      {
+       "id": "8d1c2c2",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Legal",
+        "header_size": "p",
+        "_css_classes": "eyebrow tx"
+       },
+       "elements": []
+      },
+      {
+       "id": "95d98bc",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Privacy Policy",
+        "header_size": "h1",
+        "_css_classes": "ph-h1"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "33fdbc6",
+   "elType": "widget",
+   "widgetType": "html",
+   "settings": {
+    "html": "<p class=\"legal-meta wrap\"><span>Last updated <time datetime=\"2026-10-13\">Oct 13, 2026</time></span><span>Read time 3 min</span></p>",
+    "_title": "Updated"
+   },
+   "elements": []
+  },
+  {
+   "id": "f3d7e2f",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec sec-tight",
+    "html_tag": "section",
+    "_title": "Policy"
+   },
+   "elements": [
+    {
+     "id": "52f9d22",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap legal"
+     },
+     "elements": [
+      {
+       "id": "0142ee0",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<nav class=\"toc\" aria-label=\"On this page\"><p class=\"cap-h\">On this page</p><ol><li><a href=\"#information-we-collect\">Information We Collect</a></li><li><a href=\"#how-we-use-your-information\">How We Use Your Information</a></li><li><a href=\"#legal-basis-for-processing\">Legal Basis for Processing</a></li><li><a href=\"#sharing-your-information\">Sharing Your Information</a></li><li><a href=\"#data-retention\">Data Retention</a></li><li><a href=\"#your-rights\">Your Rights</a></li><li><a href=\"#data-security\">Data Security</a></li><li><a href=\"#international-data-transfers\">International Data Transfers</a></li><li><a href=\"#children-s-privacy\">Children’s Privacy</a></li><li><a href=\"#third-party-links\">Third-Party Links</a></li><li><a href=\"#changes-to-this-policy\">Changes to This Policy</a></li><li><a href=\"#contact-us\">Contact Us</a></li></ol></nav>",
+        "_title": "Contents"
+       },
+       "elements": []
+      },
+      {
+       "id": "279e5a2",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>At Simpliigence Technologies Pvt. Ltd. (“Simpliigence”, “we”, “our”, or “us”), your privacy is of paramount importance to us. This Privacy Policy explains how we collect, use, share, and protect your personal information when you engage with our website, services, or communications. By interacting with us, you consent to the data practices described in this policy.</p><h2 id=\"information-we-collect\">Information We Collect</h2><p>We collect various types of personal information to provide and improve our services. This may include your full name, email address, phone number, job title, company name, and location. We may also collect technical data such as IP addresses, browser type, device information, and how you interact with our website. Additionally, cookies and similar technologies are used to enhance your user experience and help us understand website traffic patterns. We may also receive your information from third-party sources, including public databases, partners such as Salesforce, and marketing platforms.</p><h2 id=\"how-we-use-your-information\">How We Use Your Information</h2><p>Your data is used to operate, improve, and personalize our services. This includes responding to inquiries, delivering services and support, processing payments, sending updates or newsletters, and complying with legal obligations. We may also use your data to enhance security and detect fraudulent activity. For marketing purposes, we will only use your information with your explicit consent, which you may withdraw at any time.</p><h2 id=\"legal-basis-for-processing\">Legal Basis for Processing</h2><p>We process your information on legal bases depending on your location, such as your consent, the necessity to fulfill contractual obligations, legal compliance, or our legitimate interest in improving services and ensuring effective communication.</p><h2 id=\"sharing-your-information\">Sharing Your Information</h2><p>Simpliigence does not sell your personal information. However, we may share it with trusted third-party service providers such as CRM platforms, hosting providers, or analytics tools, all of whom are contractually obligated to protect your data. Your information may also be shared with legal authorities if required by law, or in the event of a merger, acquisition, or restructuring of our business.</p><h2 id=\"data-retention\">Data Retention</h2><p>We retain your data only as long as necessary for the purposes outlined in this policy or as required by applicable laws. After this period, your information is either deleted securely or anonymized.</p><h2 id=\"your-rights\">Your Rights</h2><p>Depending on your jurisdiction, you may have rights over your personal data, such as the right to access, correct, delete, or object to processing. You may also request to receive your data in a portable format or withdraw consent for marketing communications. To exercise these rights, please contact us at <a href=\"mailto:marketing@simpliigence.com\">marketing@simpliigence.com</a>.</p><h2 id=\"data-security\">Data Security</h2><p>We implement industry-standard security measures to protect your information from unauthorized access, disclosure, alteration, or destruction. These safeguards include SSL encryption, secure infrastructure, restricted access, and staff training.</p><h2 id=\"international-data-transfers\">International Data Transfers</h2><p>As a global business, your personal data may be transferred and processed outside your country of residence. We ensure that such transfers are carried out with appropriate legal safeguards in compliance with international data protection laws.</p><h2 id=\"children-s-privacy\">Children’s Privacy</h2><p>Our services are not intended for children under 16 years of age. We do not knowingly collect data from minors. If we discover that we have collected information from a child, we will delete it promptly.</p><h2 id=\"third-party-links\">Third-Party Links</h2><p>Our website may contain links to third-party websites. We are not responsible for the privacy practices or content of those sites and encourage you to review their privacy policies before providing any personal information.</p><h2 id=\"changes-to-this-policy\">Changes to This Policy</h2><p>We reserve the right to update this Privacy Policy from time to time. Any changes will be reflected on this page with a new effective date. Continued use of our services after changes indicates your acceptance of the revised policy.</p><h2 id=\"contact-us\">Contact Us</h2><p>If you have any questions, concerns, or requests related to this Privacy Policy or your personal information, please get in touch with us at: Simpliigence Technologies Pvt. Ltd.</p><ul><li>Phone: +1 (973) 218-4840</li><li>Website: <a href=\"https://www.simpliigence.com\">www.simpliigence.com</a></li><li>Email: <a href=\"mailto:marketing@simpliigence.com\">marketing@simpliigence.com</a></li></ul>",
+        "_css_classes": "prose"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

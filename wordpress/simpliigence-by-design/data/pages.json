@@ -1,0 +1,74 @@
+[
+ {
+  "key": "home",
+  "path": "/",
+  "title": "Home",
+  "file": "home.json"
+ },
+ {
+  "key": "expertise",
+  "path": "/expertise/",
+  "title": "Expertise",
+  "file": "expertise.json"
+ },
+ {
+  "key": "enterprise",
+  "path": "/expertise/enterprise-by-design/",
+  "title": "Enterprise By Design",
+  "file": "enterprise.json"
+ },
+ {
+  "key": "concierge",
+  "path": "/expertise/concierge-by-design/",
+  "title": "Concierge By Design",
+  "file": "concierge.json"
+ },
+ {
+  "key": "salesforce",
+  "path": "/expertise/salesforce-by-design/",
+  "title": "Salesforce By Design",
+  "file": "salesforce.json"
+ },
+ {
+  "key": "placement",
+  "path": "/expertise/placement-by-design/",
+  "title": "Placement By Design",
+  "file": "placement.json"
+ },
+ {
+  "key": "by-design",
+  "path": "/simpliigence-by-design/",
+  "title": "Simpliigence By Design",
+  "file": "by-design.json"
+ },
+ {
+  "key": "about",
+  "path": "/about-simpliigence/",
+  "title": "About Simpliigence",
+  "file": "about.json"
+ },
+ {
+  "key": "customers",
+  "path": "/customers/",
+  "title": "Customers",
+  "file": "customers.json"
+ },
+ {
+  "key": "insights",
+  "path": "/insights/",
+  "title": "Insights",
+  "file": "insights.json"
+ },
+ {
+  "key": "contact",
+  "path": "/talk-to-a-solution-architect/",
+  "title": "Talk to a Solution Architect",
+  "file": "contact.json"
+ },
+ {
+  "key": "privacy",
+  "path": "/privacy-policy/",
+  "title": "Privacy Policy",
+  "file": "privacy.json"
+ }
+]

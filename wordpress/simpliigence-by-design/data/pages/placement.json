@@ -1,0 +1,1124 @@
+{
+ "content": [
+  {
+   "id": "818f9f9",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx phero",
+    "html_tag": "section",
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "02d71ef",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class=\"ph-sky\" aria-hidden=\"true\"><span class=\"ph-glow\"></span></div>",
+      "_title": "Sky"
+     },
+     "elements": []
+    },
+    {
+     "id": "00423eb",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap ph-in ph-split"
+     },
+     "elements": [
+      {
+       "id": "77f8366",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx ph-copy"
+       },
+       "elements": [
+        {
+         "id": "a82b602",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/expertise/\">Expertise</a></li><li><span aria-current=\"page\">Placement By Design</span></li></ol></nav>",
+          "_title": "Breadcrumbs"
+         },
+         "elements": []
+        },
+        {
+         "id": "0c6d897",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Placement By Design",
+          "header_size": "p",
+          "_css_classes": "eyebrow tx"
+         },
+         "elements": []
+        },
+        {
+         "id": "f9392a8",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Your Roadmap Shouldn't Wait on Open Roles",
+          "header_size": "h1",
+          "_css_classes": "ph-h1"
+         },
+         "elements": []
+        },
+        {
+         "id": "6314106",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Enterprise IT Staffing for Financial Services, Healthcare and Retail</p>",
+          "_css_classes": "ph-lede"
+         },
+         "elements": []
+        },
+        {
+         "id": "20ac4b3",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>71% of technology leaders say skills shortages delayed their projects in the past year, and 49% saw projects canceled outright. <sup><a href=\"#src-1\" aria-label=\"Source 1\">1</a></sup> How important is the placement of pre-vetted AI/ML, engineering, cloud, security and Salesforce talent in weeks, not months, so your AI, security and modernization work moves on your schedule?</p>",
+          "_css_classes": "ph-more"
+         },
+         "elements": []
+        },
+        {
+         "id": "5ec2d53",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<div class=\"ctas\"><a class=\"btn btn-primary btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a></div>",
+          "_title": "Buttons"
+         },
+         "elements": []
+        },
+        {
+         "id": "3b31522",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<nav class=\"svc-chips\" aria-label=\"By Design services\"><a href=\"/expertise/enterprise-by-design/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-globe\"/></svg>Enterprise By Design</a><a href=\"/expertise/concierge-by-design/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-headset\"/></svg>Concierge By Design</a><a href=\"/expertise/salesforce-by-design/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-cloud\"/></svg>Salesforce By Design</a><a href=\"/expertise/placement-by-design/\" aria-current=page><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg>Placement By Design</a></nav>",
+          "_title": "Service links"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "e51606c",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<aside class=\"ph-card\"><ul class=\"ph-facts\"><li><b>125+</b> technology professionals</li><li><b>20 to 100+</b> resources ramped in six months</li><li><b>24x7x365</b> delivery</li></ul><ul class=\"tags\"><li>AI/ML</li><li>Cloud</li><li>.NET</li><li>Security</li><li>Java</li><li>Salesforce</li></ul></aside>",
+        "_title": "Hero facts"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "089110f",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Why It Matters"
+   },
+   "elements": [
+    {
+     "id": "64a1820",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "ad6c9db",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "8d24605",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "931f0ef",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Why It Matters",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "d05f565",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "The Work Is Ready. The Talent Isn't.",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "b5055b1",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>AI, security and modernization programs are landing on the same teams at the same time. The engineers who can build them are scarce, and every week a seat stays open is a week the roadmap slips.</p>",
+            "_css_classes": "sec-intro"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "c5aa380",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"stats cols-4\"><div class=\"stat\"><b>71%</b><p>of tech leaders say skills shortages delayed projects in the past year</p><small><a href=\"#src-1\">Robert Half, 2026</a></small></div><div class=\"stat\"><b>64%</b><p>of tech leaders say skills gaps are holding back AI integration, the most affected project type</p><small><a href=\"#src-1\">Robert Half, 2026</a></small></div><div class=\"stat\"><b>51%</b><p>of tech leaders now report an AI skills shortage, up from 28% a year earlier</p><small><a href=\"#src-2\">Nash Squared, 2025</a></small></div><div class=\"stat\"><b>56 days</b><p>average time to fill a tech role in the US and Canada</p><small><a href=\"#src-3\">Workable</a></small></div></div>",
+        "_title": "Stats"
+       },
+       "elements": []
+      },
+      {
+       "id": "1c86efc",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"cards cols-3\"><article class=\"card\"><span class=\"num\">01</span><h3>Specialist seats stay open for months</h3><p>Scarcity is concentrated in senior, specialized roles: data engineers, senior software engineers and cloud architects. <sup><a href=\"#src-4\" aria-label=\"Source 4\">4</a></sup> Software developer unemployment sits at 3.1% and security analysts at 2.7%, so the people you need already have jobs. <sup><a href=\"#src-1\" aria-label=\"Source 1\">1</a></sup></p><p class=\"cost\"><b>The cost:</b> every open seat pushes back a release, a migration or an AI pilot.</p></article><article class=\"card\"><span class=\"num\">02</span><h3>Every enterprise is chasing the same people</h3><p>Financial services alone posted close to 100,000 tech roles last year. Security postings more than doubled, and AI, ML and data science postings rose 163%. <sup><a href=\"#src-1\" aria-label=\"Source 1\">1</a></sup></p><p class=\"cost\"><b>The cost:</b> longer searches, rising offers and strong candidates lost to faster employers.</p></article><article class=\"card\"><span class=\"num\">03</span><h3>Permanent headcount doesn't flex with projects</h3><p>A cloud migration, an EHR go-live or a peak retail season needs capacity now and less of it later. Hiring full time for a 9-month push leaves you overstaffed when it ends.</p><p class=\"cost\"><b>The cost:</b> teams stretched thin during the push, or payroll carried long after it.</p></article></div>",
+        "_title": "Problems"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dfa9019",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec sec-alt",
+    "html_tag": "section",
+    "_title": "Talent Matched to the Work"
+   },
+   "elements": [
+    {
+     "id": "bc52fe1",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "05e1c64",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "af51f70",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "3600233",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Placement By Design",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "b5ec99a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Talent Matched to the Work, Not Just the Job Title",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "67c3510",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>We start with what you are building, then find people who have built it before.</p>",
+            "_css_classes": "sec-intro"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "772a05f",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"tbl-wrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">What you face</th><th scope=\"col\">What we do</th><th scope=\"col\">What changes</th></tr></thead><tbody><tr><th scope=\"row\">Specialist roles open for 50+ days</th><td>A standing network across AI/ML, .NET, Java, cloud and security, screened before you see a single profile</td><td>Shortlists in 48 to 72 hours, so work starts weeks sooner</td></tr><tr><th scope=\"row\">Competing with every enterprise for the same engineers</th><td>Recruiters who speak the stack and the industry, with reach across North America and India</td><td>Access to people who are not on the job boards</td></tr><tr><th scope=\"row\">Projects that need capacity now, not forever</th><td>Contract, contract-to-hire, direct hire and SOW teams that scale with each phase</td><td>Ramp from 20 to 100+ resources without adding permanent headcount</td></tr><tr><th scope=\"row\">Hiring teams buried in AI-written resumes</th><td>Technical screening by engineers, not keyword filters</td><td>Fewer interviews per hire and fewer mismatches</td></tr><tr><th scope=\"row\">AI programs stalled for lack of builders</th><td>Engineers with hands-on GenAI, agent workflow and LLM orchestration experience</td><td>AI roadmaps that move from pilot to production</td></tr></tbody></table></div>",
+        "_title": "Comparison table"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8eef104",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Engagement models"
+   },
+   "elements": [
+    {
+     "id": "ddb33f6",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "6e8bbf2",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "e3fdb81",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "27f1445",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Our Approach",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "465a2a6",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Pick the Model That Fits the Work",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "3fc1062",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Scale up for a modernization push, hold steady through delivery, and keep the people you want.</p>",
+            "_css_classes": "sec-intro"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "fe36638",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"cards cols-2\"><article class=\"card model\"><h3>Contract Staffing</h3><p>Specialists who join for a defined project or season and roll off cleanly when it ends.</p><dl><div><dt>Best when</dt><dd>a migration, launch or peak season needs extra hands for 3 to 12 months.</dd></div><div><dt>Outcome</dt><dd>capacity on day one, with no permanent payroll after the work ships.</dd></div></dl></article><article class=\"card model\"><h3>Contract-to-Hire</h3><p>See someone deliver on real projects before you make the offer.</p><dl><div><dt>Best when</dt><dd>the role is long term but the fit matters too much to judge from interviews alone.</dd></div><div><dt>Outcome</dt><dd>permanent hires with a proven track record inside your team.</dd></div></dl></article><article class=\"card model\"><h3>Direct Hire</h3><p>Pre-vetted candidates for permanent roles, screened for technical depth and how they work with your people.</p><dl><div><dt>Best when</dt><dd>the role carries long-term ownership of a platform, product or team.</dd></div><div><dt>Outcome</dt><dd>the right person in the seat, without months of internal sourcing.</dd></div></dl></article><article class=\"card model\"><h3>SOW Delivery Teams</h3><p>A dedicated team that owns a defined outcome end to end under a Statement of Work.</p><dl><div><dt>Best when</dt><dd>you need a result, like a cloud migration or platform build, rather than individual seats.</dd></div><div><dt>Outcome</dt><dd>one accountable partner for scope, timeline and quality, scaled from 20 to 100+ people as the program needs.</dd></div></dl></article></div>",
+        "_title": "Models"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7a921aa",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec steps-sec",
+    "html_tag": "section",
+    "_title": "Process"
+   },
+   "elements": [
+    {
+     "id": "82e5d90",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "46e65a5",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "cef646c",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "6041d5a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "From Open Role to Productive Team in Weeks",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "b828b43",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<ol class=\"steps\"><li><span class=\"st-n\">01</span><h3>Discovery</h3><p class=\"st-when\">Day 1</p><p>We learn what you are building, your stack and your deadline.</p></li><li><span class=\"st-n\">02</span><h3>Role Design</h3><p class=\"st-when\">Days 1 to 2</p><p>Skills, seniority and engagement model agreed with your hiring manager.</p></li><li><span class=\"st-n\">03</span><h3>Shortlist</h3><p class=\"st-when\">48 to 72 hours</p><p>Three to five engineer-screened candidates, not a stack of resumes.</p></li><li><span class=\"st-n\">04</span><h3>Start</h3><p class=\"st-when\">2 to 3 weeks</p><p>Interviews, offers, onboarding and access handled with you.</p></li><li><span class=\"st-n\">05</span><h3>Scale and Review</h3><p class=\"st-when\">ongoing</p><p>Add, convert or roll off as the work changes, with regular check-ins on delivery.</p></li></ol>",
+        "_title": "Process"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "00fb559",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Industries"
+   },
+   "elements": [
+    {
+     "id": "d074f25",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "30fcafe",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "06b139a",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "3034f10",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Talent That Knows Your Industry",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "9f46e72",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Every sector has its own systems, rules and pressure points. We staff to the work in front of you, not just the job title.</p>",
+            "_css_classes": "sec-intro"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "f7d58e0",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"inds\"><article class=\"ind\"><h3>Financial Services</h3><p class=\"ind-sub\">Banking, lending, credit, insurance, fintech and wealth management.</p><dl><div><dt>The pressure</dt><dd>Financial services posted close to 100,000 tech roles last year, tied for the most of any industry. <sup><a href=\"#src-1\" aria-label=\"Source 1\">1</a></sup> Teams are modernizing core systems, building fraud and risk models, automating underwriting and opening up banking APIs, often all at once and all under regulatory scrutiny.</dd></div><div><dt>Roles we place</dt><dd>Senior Java and Spring Boot developers, .NET Core microservices engineers, cloud security architects, ML engineers for fraud and risk, Agile practice leads.</dd></div><div><dt>The outcome</dt><dd>modernization and AI programs staffed by people who have shipped in regulated environments, so releases hold their dates and stay audit-ready.</dd></div></dl></article><article class=\"ind\"><h3>Healthcare &amp; Life Sciences</h3><p class=\"ind-sub\">Health systems, health tech and clinical operations.</p><dl><div><dt>The pressure</dt><dd>For five straight years, healthcare CIOs have named IT talent strain a leading operational burden, and 39% call retaining and budgeting for qualified IT staff their single biggest IT challenge. <sup><a href=\"#src-5\" aria-label=\"Source 5\">5</a></sup> EHR and EPIC integrations, HIPAA-compliant portals and cloud migrations can't wait for a full hiring cycle.</dd></div><div><dt>Roles we place</dt><dd>EPIC certified analysts and integrators, health tech engineers (.NET and Java), data pipeline engineers (GCP and Azure), cloud and DevSecOps engineers.</dd></div><div><dt>The outcome</dt><dd>integrations and portals delivered by people fluent in HIPAA and clinical workflows, with surge capacity ready for go-lives.</dd></div></dl></article><article class=\"ind\"><h3>Retail &amp; E-Commerce</h3><p class=\"ind-sub\">Consumer brands, digital commerce and retail operations.</p><dl><div><dt>The pressure</dt><dd>46% of retail and consumer goods companies now name the AI talent shortage as their top barrier to adoption, up from 31% a year earlier, while 92% plan to grow AI budgets. <sup><a href=\"#src-6\" aria-label=\"Source 6\">6</a></sup> Add omnichannel fulfillment, inventory forecasting and a peak season that doesn't move.</dd></div><div><dt>Roles we place</dt><dd>Full-stack developers (Java, React, .NET), cloud solutions architects, predictive analytics specialists, cybersecurity engineers.</dd></div><div><dt>The outcome</dt><dd>platform work finished ahead of peak, with contract capacity that scales up for the season and back down after it.</dd></div></dl></article></div>",
+        "_title": "Industries"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "38ffcd7",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec sec-alt",
+    "html_tag": "section",
+    "_title": "Case study"
+   },
+   "elements": [
+    {
+     "id": "da07c90",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "fd4db2f",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<article class=\"case\" id=\"case\"><div class=\"case-top\"><p class=\"eyebrow\">In Practice</p><h2>The Engineers Behind an Agentic AI Platform for Investment Banking</h2><ul class=\"tags\"><li>Python GenAI</li><li>.NET Core</li><li>React JS</li><li>AWS</li></ul></div><div class=\"case-cols\"><div><h3>The challenge</h3><p>A global fintech company serving investment banks needed bankers to turn large volumes of company, market and deal data into client-ready material on tight deadlines. Research, pitching and monitoring ran on disconnected tools, and more output meant more analysts.</p></div><div><h3>What we built</h3><p>Our engineers joined the core team and delivered across the full stack: Python GenAI agent workflows and LLM orchestration, .NET Core APIs and audit trails, a React banker workspace with an Excel add-in, and a secure, auto-scaling, model-agnostic AWS platform. Experts review every AI output before it reaches a client.</p></div><div><h3>The result</h3><p>Client-ready drafts in a fraction of the time, more coverage and mandates per team without new headcount, and AI output that is traceable and audit-ready.</p></div></div></article>",
+        "_title": "Case study"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "783b0a4",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Built by Engineers"
+   },
+   "elements": [
+    {
+     "id": "1a0d229",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "ba026f6",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "29ed4f0",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "2998a56",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Built by Engineers, for Engineering Teams",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "1392927",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>We are a technology consultancy first. The same architects who design AI and Salesforce platforms for our clients help screen the people we place.</p>",
+            "_css_classes": "sec-intro"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "ed8a713",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"stats cols-4 stats-band\"><div class=\"stat\"><b>125+</b><span>technology professionals</span><p>Across AI, engineering, cloud, security and Salesforce</p></div><div class=\"stat\"><b>20 to 100+</b><span>resources in six months</span><p>How fast we have helped enterprises scale delivery teams</p></div><div class=\"stat\"><b>24x7x365</b><span>delivery coverage</span><p>North America and India teams working across time zones</p></div><div class=\"stat\"><b>4</b><span>engagement models</span><p>Contract, contract-to-hire, direct hire and SOW, under one partner</p></div></div>",
+        "_title": "Numbers"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d26bcc0",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec sec-alt",
+    "html_tag": "section",
+    "_title": "Results"
+   },
+   "elements": [
+    {
+     "id": "b310570",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap split"
+     },
+     "elements": [
+      {
+       "id": "dfd6eb1",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx split-main"
+       },
+       "elements": [
+        {
+         "id": "4e5e52d",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Results You Can Hold Us To",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "2b219a1",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Staffing should show up in delivery, not just in headcount. These are the numbers we track and review with you every quarter.</p>",
+          "_css_classes": "sec-intro"
+         },
+         "elements": []
+        },
+        {
+         "id": "2146fed",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<ul class=\"metrics\"><li><b>Time to shortlist</b><span>hours from role sign-off to qualified candidates in front of you</span></li><li><b>Time to start</b><span>days from shortlist to a productive engineer on your team</span></li><li><b>Interview-to-offer ratio</b><span>how many interviews it takes to make a hire</span></li><li><b>Retention and conversion</b><span>how many placements stay, extend or convert to full time</span></li><li><b>Delivery impact</b><span>the releases, migrations and go-lives our people helped land on time</span></li></ul>",
+          "_title": "Metrics"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "405101e",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx split-side"
+       },
+       "elements": [
+        {
+         "id": "ac12906",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Where Teams Bring Us In",
+          "header_size": "h3",
+          "_css_classes": "side-h"
+         },
+         "elements": []
+        },
+        {
+         "id": "8f72ba7",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<ul class=\"checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Legacy core system modernization (.NET and Java)</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Cloud migration to AWS, Azure or GCP</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>AI/ML and generative AI engineering, from pilot to production</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Fraud, risk and underwriting model development</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>EHR and EPIC integration and go-live support</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>E-commerce builds and peak-season surge capacity</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Cybersecurity and DevSecOps programs</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Salesforce admins, developers and architects</span></li></ul>",
+          "_title": "List"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d39b535",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Open role"
+   },
+   "elements": [
+    {
+     "id": "0792603",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap split"
+     },
+     "elements": [
+      {
+       "id": "30a1eca",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx split-main"
+       },
+       "elements": [
+        {
+         "id": "15a1421",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Have a Role That's Been Open Too Long?",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "df001a8",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Tell us what you are building and when it needs to ship. We will come back with a staffing plan and the first candidates within days.</p>",
+          "_css_classes": "sec-intro"
+         },
+         "elements": []
+        },
+        {
+         "id": "171ae13",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-primary btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "3d49d4d",
+       "elType": "widget",
+       "widgetType": "shortcode",
+       "settings": {
+        "shortcode": "[sbd_contact_card]",
+        "_css_classes": "split-side"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "959346c",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec faq",
+    "html_tag": "section",
+    "_title": "FAQ"
+   },
+   "elements": [
+    {
+     "id": "2190267",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap faq-in"
+     },
+     "elements": [
+      {
+       "id": "e69ae92",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx faq-head"
+       },
+       "elements": [
+        {
+         "id": "45d1981",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "FAQ",
+          "header_size": "p",
+          "_css_classes": "eyebrow tx"
+         },
+         "elements": []
+        },
+        {
+         "id": "e315f70",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Frequently Asked Questions",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "b97841f",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "8e39465",
+       "elType": "widget",
+       "widgetType": "accordion",
+       "settings": {
+        "tabs": [
+         {
+          "_id": "2b2af0c",
+          "tab_title": "What roles does Placement By Design fill?",
+          "tab_content": "<p>Pre-vetted AI/ML, .NET, Java, cloud, security and Salesforce talent, from senior engineers and architects to EPIC analysts and Salesforce admins, developers and architects.</p>"
+         },
+         {
+          "_id": "7d817ca",
+          "tab_title": "How fast can Simpliigence send candidates?",
+          "tab_content": "<p>Shortlists of three to five engineer-screened candidates arrive in 48 to 72 hours, with a typical start in 2 to 3 weeks.</p>"
+         },
+         {
+          "_id": "488760d",
+          "tab_title": "Which hiring models are available?",
+          "tab_content": "<p>Contract staffing, contract-to-hire, direct hire, and SOW delivery teams that own a defined outcome end to end.</p>"
+         },
+         {
+          "_id": "57c7437",
+          "tab_title": "Which industries does Placement By Design focus on?",
+          "tab_content": "<p>Financial services, healthcare and life sciences, and retail and e-commerce.</p>"
+         },
+         {
+          "_id": "8f2487a",
+          "tab_title": "How large can a placed team get?",
+          "tab_content": "<p>We have helped enterprises scale from 20 to 100+ resources in six months, without adding permanent headcount.</p>"
+         }
+        ],
+        "faq_schema": "yes",
+        "title_html_tag": "h3",
+        "icon_align": "right",
+        "selected_icon": {
+         "value": "fas fa-plus",
+         "library": "fa-solid"
+        },
+        "selected_active_icon": {
+         "value": "fas fa-minus",
+         "library": "fa-solid"
+        },
+        "_css_classes": "faq-acc"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "46f6838",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec sources-sec",
+    "html_tag": "section",
+    "_title": "Sources"
+   },
+   "elements": [
+    {
+     "id": "c7e6ec6",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "3f26e27",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Sources",
+        "header_size": "h2",
+        "_css_classes": "src-h"
+       },
+       "elements": []
+      },
+      {
+       "id": "84e6f69",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<ol class=\"sources\"><li id=\"src-1\"><span>71% delays, 49% canceled, AI integration 64%, ~100,000 financial services tech roles, AI/ML postings up 163%, security postings up 124%, developer unemployment 3.1%, security analysts 2.7%</span> <cite>Robert Half, 2026 Technology job market</cite></li><li id=\"src-2\"><span>51% AI skills shortage, up from 28%</span> <cite>Nash Squared / Harvey Nash Digital Leadership Report 2025</cite></li><li id=\"src-3\"><span>56 days to fill a tech role, US and Canada</span> <cite>Workable, key hiring metrics for tech roles</cite></li><li id=\"src-4\"><span>Scarcity concentrated in data engineers, senior software engineers, cloud architects</span> <cite>ManpowerGroup IT World of Work 2025, via Staffing Industry Analysts</cite></li><li id=\"src-5\"><span>39% of healthcare CIOs, talent strain five years running</span> <cite>Stoltenberg 12th Health IT Industry Outlook, via Health IT Answers</cite></li><li id=\"src-6\"><span>46% retail and CPG AI talent barrier (from 31%), 92% growing AI budgets</span> <cite>Nvidia State of AI in Retail and CPG 2026, via RetailWire</cite></li><li id=\"src-7\"><span>125+ professionals, 20 to 100+ in six months, 24x7x365</span> <cite>Simpliigence Expertise page and homepage</cite></li></ol>",
+        "_title": "Sources"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "42d1996",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec cta-sec",
+    "html_tag": "section",
+    "_title": "Call to action"
+   },
+   "elements": [
+    {
+     "id": "73f6440",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "64cea55",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx cta"
+       },
+       "elements": [
+        {
+         "id": "77b8a8d",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<svg class=\"cta-cloud\" aria-hidden=\"true\"><use href=\"#i-cloudfill\"/></svg>",
+          "_title": "Cloud"
+         },
+         "elements": []
+        },
+        {
+         "id": "4a6e169",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Build What Matters, By Design.",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "8ebb468",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-gold btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "49724ca",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec ins-strip",
+    "html_tag": "section",
+    "_title": "Articles"
+   },
+   "elements": [
+    {
+     "id": "8b8a34b",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "8a0ba3d",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "43d4b68",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "1d7cd18",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Browse Our Articles",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "a02887f",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/insights/\">All Insights <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Link"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "27974d8",
+       "elType": "widget",
+       "widgetType": "shortcode",
+       "settings": {
+        "shortcode": "[sbd_insights layout=\"cards\" count=\"3\"]"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+/* =====================================================================
+   Elementor compatibility. Containers made by the layouts carry the class "sbx":
+   their default padding and gap are reset so this stylesheet controls the layout.
+   Widgets keep their own wrapper div; the rules below make headings and text
+   inside those wrappers look exactly like the hand-built design.
+   ===================================================================== */
+.sbd .e-con.sbx { --padding-top: 0px; --padding-right: 0px; --padding-bottom: 0px; --padding-left: 0px; --gap: 0px; --row-gap: 0px; --column-gap: 0px; --display: block; --min-height: 0; --flex-wrap: nowrap; --margin-top: 0px; --margin-bottom: 0px; --border-radius: 0; --container-widget-width: 100%; }
+.sbd .e-con.sbx::before { content: none; }
+.sbd .e-con.sbx.hero-in { --display: flex; }
+.sbd .elementor-widget.elementor-widget { margin: 0; }
+.sbd .elementor-widget-text-editor p:last-child { margin-bottom: 0; }
+.sbd .elementor-heading-title { line-height: 1.15; }
+.sbd h3.elementor-heading-title { line-height: 1.25; }
+.sbd p.elementor-heading-title { line-height: inherit; }
+.sbd .elementor a { text-decoration: none; }
+.sbd .elementor .tx > * { font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; margin: 0; max-width: none; line-height: inherit; }
+.sbd .elementor .eyebrow.tx { display: flex; }
+.sbd .elementor .hero-in .elementor-widget, .sbd .elementor .st-in .elementor-widget { width: 100%; }
+.sbd .elementor .hero h1, .sbd .elementor .hero .lede, .sbd .elementor .st-text { margin-left: auto; margin-right: auto; }
+.sbd .elementor .hero-in .eyebrow.tx, .sbd .elementor .st-in .eyebrow.tx { justify-content: center; }
+.sbd .elementor .st-in .eyebrow.tx { margin-bottom: 20px; }
+.sbd .elementor .sec-head { align-items: flex-end; }
+.sbd .elementor .sh-copy { flex: 1 1 auto; }
+.sbd .elementor .sec-head > .elementor-widget-html { flex: none; width: auto; }
+.sbd .elementor .sv-head > .elementor-widget-text-editor p { margin: 24px 0 32px; font-size: 1.125rem; max-width: 42ch; }
+.sbd .elementor .bd-copy .eyebrow.tx { margin-bottom: 20px; }
+.sbd .elementor .bd-label.tx { margin-top: clamp(56px, 7vw, 88px); }
+.sbd .elementor .bd-list .bd-label.tx { margin-top: 0; }
+.sbd .elementor .cta > .elementor-widget { width: auto; position: relative; }
+.sbd .elementor .cta > .elementor-widget-html:first-child { position: static; }
+.sbd .elementor .faq-head > .elementor-widget { width: 100%; }
+.sbd .elementor .ph-in .eyebrow.tx { margin-top: 18px; }
+.sbd .elementor .split-side.elementor-widget, .sbd .elementor .split-side { width: auto; }
+.sbd .elementor .careers-card > .elementor-widget { position: relative; }
+.sbd .elementor .pr-copy .eyebrow.tx, .sbd .elementor .sh-copy .eyebrow.tx, .sbd .elementor .faq-head .eyebrow.tx { margin-bottom: 16px; }
+.sbd .elementor .sh-copy .sec-intro p { margin-top: 16px; }
+.sbd .elementor-widget-shortcode .elementor-shortcode { display: block; }
+/* Elementor's editor: keep the design while editing */
+.elementor-editor-active .sbd .phero, .elementor-editor-active .sbd .hero { margin-top: 0; }
+/* Decorative layers (sky, glows) sit in an HTML widget: let them position against the section, not the widget. */
+.sbd .elementor .elementor-widget-html:has(> [aria-hidden="true"]:only-child) { position: static; }
+.sbd .elementor .sky-zone, .sbd .elementor .phero { --display: block; }
+.sbd .ftr .ftr-h { font-family: var(--f-head); font-weight: 600; font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase; color: #fff; margin: 0 0 18px; }
+:root { --f-head: "Inter", "Inter Fallback", system-ui, -apple-system, "Segoe UI", sans-serif; --f-body: "Source Sans 3", "Source Sans Pro", "Source Sans Fallback", system-ui, -apple-system, "Segoe UI", sans-serif; }
+/* The greeting is rewritten by the time-of-day script; keep room for two lines on phones so the hero does not jump. */
+@media (max-width: 560px) { .sunhero .greet { min-height: 2.8em; } }
+.sbd .ftr small { color: #8FA9D6; }

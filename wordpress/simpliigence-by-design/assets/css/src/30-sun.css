@@ -1,0 +1,89 @@
+/* Time-of-day layer on top of site.css.
+   Colours here come from variables that assets/js/sun.js sets from the real sun position. */
+
+/* page colour changes glide instead of jumping */
+body, .hdr, .services, .insights, .statement, .clients, .tile, .svc, .feat, .ins-list, .mod, .blueprint, .team, .teams-wrap { transition: background-color 1.2s ease, color 1.2s ease, border-color 1.2s ease, box-shadow 1.2s ease; }
+
+/* ---------- hero sky ---------- */
+.sunhero { padding: 0 0 clamp(56px, 7vw, 88px); margin-top: -76px; overflow: visible; }
+.sky-zone { position: relative; overflow: hidden; padding: calc(76px + clamp(48px, 6vw, 88px)) 0 300px; }
+.sky { position: absolute; inset: 0; background: linear-gradient(180deg, var(--sky-top, #73A1E2) 0%, var(--sky-mid, #C7D9F3) 58%, var(--sky-bot, #F1F6FC) 100%); }
+.sky-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+#stars circle { fill: #FFFFFF; }
+#stars { transition: opacity 2s ease; }
+#sunc { fill: var(--sun-c, #FFF3CF); transition: opacity 1.5s ease; }
+#halo, #moon { transition: opacity 1.5s ease; }
+#moon { fill: #F4F1E6; }
+.city { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 320px; }
+#far rect { fill: var(--bld-far, #C7D9F3); }
+#near > rect { fill: var(--bld, #C7D9F3); }
+#wins .w { fill: var(--win-off, #d0dff5); opacity: .55; transition: fill 1.2s ease, opacity 1.2s ease; }
+#wins .w.on { fill: #FFCB64; opacity: 1; }
+/* city meets the page: soft fade into the page background */
+.sky-zone::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 40px; background: linear-gradient(180deg, transparent, var(--bg)); pointer-events: none; }
+
+.sunhero .hero-in { position: relative; z-index: 1; }
+.sunhero h1 { color: var(--hero-ink, #102548); text-shadow: var(--hero-shadow); transition: color 1.2s ease; }
+.sunhero .lede { color: var(--hero-sub, #153262); text-shadow: var(--hero-shadow); }
+html[data-sky="light"] .sunhero h1 em { background: linear-gradient(100deg, #1F4A90 10%, #2A63C4 90%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
+html[data-sky="dark"] .sunhero h1 em { background: linear-gradient(100deg, #C7D9F3 5%, #FFCB64 95%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
+.sunhero .btn-ghost { color: var(--hero-ink, #102548); border-color: color-mix(in srgb, var(--hero-ink, #102548) 40%, transparent); background: color-mix(in srgb, var(--surface) 20%, transparent); backdrop-filter: blur(6px); }
+.sunhero .btn-ghost:hover { border-color: var(--hero-ink, #102548); color: var(--hero-ink, #102548); }
+.sunhero .pill { background: color-mix(in srgb, var(--surface) 72%, transparent); }
+html[data-sky="dark"][data-mode="light"] .sunhero .pill { background: rgba(16, 37, 72, .35); color: #fff; border-color: rgba(255, 255, 255, .3); }
+.greet { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; font: 600 1rem/1.4 var(--f-head); color: var(--hero-ink, #102548); text-shadow: var(--hero-shadow); max-width: 60ch; }
+.greet::before { content: ""; width: 10px; height: 10px; border-radius: 50%; flex: none; background: var(--sun-c, #FFB422); box-shadow: 0 0 0 4px color-mix(in srgb, var(--sun-c, #FFB422) 30%, transparent); }
+
+/* the blueprint sits in front of the city */
+.bp-wrap { position: relative; z-index: 2; margin-top: -230px; }
+.sunhero .blueprint { margin-top: 0; }
+
+/* ---------- follow-the-sun strip: local time in each office ---------- */
+.teams-wrap { max-width: 1080px; margin: 20px auto 0; padding: 20px 24px 24px; border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--surface); box-shadow: var(--shadow); }
+.teams-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.teams-head .eyebrow { margin: 0; }
+.teams-live { font: 500 .875rem/1.3 var(--f-head); color: var(--muted); }
+.teams { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.team { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 14px; border: 1px solid var(--line); background: var(--bg); }
+.tm-city { display: inline-flex; align-items: center; gap: 8px; font: 500 .875rem/1.2 var(--f-head); color: var(--muted); }
+.tm-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--line-2); }
+.team.on .tm-dot { background: #FFB422; box-shadow: 0 0 0 3px rgba(255, 180, 34, .3); }
+.tm-time { font: 600 1.5rem/1.15 var(--f-head); letter-spacing: -.02em; color: var(--heading); font-variant-numeric: tabular-nums; }
+.tm-state { font-size: .875rem; color: var(--muted); }
+.team.on .tm-state { color: var(--accent-text); font-weight: 600; }
+
+/* ---------- toggle icon ---------- */
+.theme-t .ico { display: none; }
+html[data-pref="auto"] .theme-t .t-auto, html[data-pref="light"] .theme-t .t-light, html[data-pref="dark"] .theme-t .t-dark { display: block; }
+
+/* ---------- review bar (only with ?review) ---------- */
+.review { position: fixed; z-index: 70; left: 50%; bottom: 16px; transform: translateX(-50%); width: min(760px, calc(100% - 24px)); padding: 14px 16px; border-radius: 16px; background: rgba(16, 37, 72, .92); color: #fff; box-shadow: 0 20px 50px -20px rgba(0, 0, 0, .6); backdrop-filter: blur(10px); font: 500 .875rem/1.3 var(--f-head); }
+.rv-top { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.rv-top b { font-weight: 600; margin-right: auto; }
+.review select, .review button { font: inherit; color: #fff; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .25); border-radius: 8px; padding: 6px 10px; }
+.review select option { color: #102548; }
+.review input[type=range] { width: 100%; margin: 10px 0 8px; accent-color: #FFB422; }
+.rv-moms { display: flex; flex-wrap: wrap; gap: 6px; }
+.rv-moms button { padding: 5px 10px; font-size: .8125rem; }
+.review button:hover { background: rgba(255, 255, 255, .2); }
+body.has-review { padding-bottom: 150px; }
+
+@media (max-width: 860px) {
+  .teams { grid-template-columns: 1fr 1fr; }
+  .sky-zone { padding-bottom: 260px; }
+  .city { height: 260px; }
+  .bp-wrap { margin-top: -190px; }
+}
+@media (max-width: 560px) {
+  .sunhero { margin-top: -68px; }
+  .sky-zone { padding-top: calc(68px + 40px); padding-bottom: 220px; }
+  .city { height: 220px; }
+  .bp-wrap { margin-top: -150px; }
+  .greet { font-size: .9375rem; text-align: left; }
+  .teams-wrap { padding: 16px; }
+  .tm-time { font-size: 1.25rem; }
+}
+
+/* soft shade behind the hero copy so text stays readable at dawn and dusk */
+.sunhero .hero-in::before { content: ""; position: absolute; z-index: -1; left: 50%; top: -24px; width: min(1000px, 120%); height: calc(100% + 48px); transform: translateX(-50%); background: radial-gradient(closest-side, var(--scrim, transparent) 0%, var(--scrim, transparent) 55%, transparent 100%); pointer-events: none; transition: background 1.2s ease; }
+html[data-sky="dark"] .sunhero .btn-ghost { background: rgba(16, 37, 72, .4); border-color: rgba(255, 255, 255, .55); color: #FFFFFF; }

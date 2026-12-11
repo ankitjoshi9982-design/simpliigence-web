@@ -1,0 +1,648 @@
+{
+ "content": [
+  {
+   "id": "fcc4b55",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx phero",
+    "html_tag": "section",
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "17190f4",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class=\"ph-sky\" aria-hidden=\"true\"><span class=\"ph-glow\"></span></div>",
+      "_title": "Sky"
+     },
+     "elements": []
+    },
+    {
+     "id": "9661f15",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap ph-in"
+     },
+     "elements": [
+      {
+       "id": "91d654f",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><span aria-current=\"page\">About Simpliigence</span></li></ol></nav>",
+        "_title": "Breadcrumbs"
+       },
+       "elements": []
+      },
+      {
+       "id": "35909c7",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "About Simpliigence",
+        "header_size": "p",
+        "_css_classes": "eyebrow tx"
+       },
+       "elements": []
+      },
+      {
+       "id": "79adf82",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Architecture-First Salesforce Consulting Partner",
+        "header_size": "h1",
+        "_css_classes": "ph-h1"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "844cde4",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx stats-wrap",
+    "_title": "Stats"
+   },
+   "elements": [
+    {
+     "id": "2c4d852",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "b68f1ac",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"stats cols-4 stats-hero\"><div class=\"stat\"><b>300+</b><span>Successful Projects</span><p>Delivered across 9+ industries</p></div><div class=\"stat\"><b>125+</b><span>Clients</span><p>Trust us with their most critical initiatives</p></div><div class=\"stat\"><b>125+</b><span>Certified Expert</span><p>Across the US, Canada, and India</p></div><div class=\"stat\"><b>4</b><span>Awards</span><p>3x Salesforce Innovation Awards, 1x Zoho Partner Award</p></div></div>",
+        "_title": "Stats"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1228744",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Your Innovation Partner"
+   },
+   "elements": [
+    {
+     "id": "14bfe2a",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap split"
+     },
+     "elements": [
+      {
+       "id": "f188683",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx split-main"
+       },
+       "elements": [
+        {
+         "id": "825391d",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Your Innovation Partner",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "1b7b195",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Founded in 2020, Simpliigence emerged from a simple belief:</p><blockquote class=\"pull\">“every business deserves technology that accelerates their unique strengths, not generic solutions that create new complexities.”</blockquote><p>Today, we're an architecture-first Salesforce consulting partner, accredited in Sales, Agentforce Services, and Small Business, prioritizing top-tier technology investments.</p><p>From growth-stage companies scaling rapidly to global enterprises managing complex transformations, our clients choose us because we architect solutions tailored to their unique operating needs.</p>",
+          "_css_classes": "prose-sm"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "8052052",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<figure class=\"about-badge\"><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/salesforce-partner.webp\" alt=\"Salesforce Accredited Partner\" width=\"240\" height=\"240\" loading=\"lazy\"><figcaption>Accredited in Sales, Agentforce Services, and Small Business</figcaption></figure>",
+        "_title": "Badge",
+        "_css_classes": "split-side"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f90ab7d",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec sec-alt",
+    "html_tag": "section",
+    "_title": "How we work"
+   },
+   "elements": [
+    {
+     "id": "049a032",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "e7ed9cc",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "48972e5",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "becf74c",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "How we work",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "7949ca7",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"lists cols-3\"><article class=\"list-card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg></span><h3>Architecture First</h3><ul class=\"checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Scalable design foundation</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Reduced tech sprawl</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Business-focused technical decisions</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Salesforce-native solutions</span></li></ul></article><article class=\"list-card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-bolt\"/></svg></span><h3>Innovation</h3><ul class=\"checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Setting you up for success tomorrow</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Measurable business outcomes</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Long-term partnership approach</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Transparent processes with built-in accountability</span></li></ul></article><article class=\"list-card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-globe\"/></svg></span><h3>Global Delivery</h3><ul class=\"checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>24/7 × 365 support across US, Canada, and India</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Cross-timezone collaboration</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Multi-cultural teams</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Specialised technical expertise at every tier</span></li></ul></article></div>",
+        "_title": "Pillars"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "25b9dae",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Leadership"
+   },
+   "elements": [
+    {
+     "id": "9f29bf8",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "4674238",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "91952d7",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "ca0100a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Leadership",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "d4a5d71",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "The team behind Simpliigence",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "4c52166",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"team-grid\"><article class=\"person\" id=\"raghu-seetharam\"><img src=\"/wp-content/uploads/2026/05/Raghu-Seetharam-Founder-CEO-.png\" alt=\"Raghu Seetharam, Founder & CEO\" width=\"300\" height=\"300\" loading=lazy decoding=\"async\"><h3>Raghu Seetharam</h3><p>Founder &amp; CEO</p></article><article class=\"person\" id=\"vivin-deshpande\"><img src=\"/wp-content/uploads/2026/05/Vivin-Deshpande-Co-founder-CTO.png\" alt=\"Vivin Deshpande, Co-founder & CTO\" width=\"300\" height=\"300\" loading=lazy decoding=\"async\"><h3>Vivin Deshpande</h3><p>Co-founder &amp; CTO</p></article><article class=\"person\" id=\"sudha-r\"><img src=\"/wp-content/uploads/2026/05/Sudha-R-Co-founder-.png\" alt=\"Sudha R, Co-founder\" width=\"300\" height=\"300\" loading=lazy decoding=\"async\"><h3>Sudha R</h3><p>Co-founder</p></article><article class=\"person\" id=\"anupama-b\"><img src=\"/wp-content/uploads/2026/05/Anupama-B-Architect-Salesforce-Projects-.jpg\" alt=\"Anupama B, Senior Director, Technical Architect\" width=\"300\" height=\"300\" loading=lazy decoding=\"async\"><h3>Anupama B</h3><p>Senior Director, Technical Architect</p></article><article class=\"person\" id=\"scott-murray\"><img src=\"/wp-content/uploads/2026/11/Scott-Murray.webp\" alt=\"Scott Murray, Senior Director\" width=\"400\" height=\"400\" loading=lazy decoding=\"async\"><h3>Scott Murray</h3><p>Senior Director</p></article><article class=\"person\" id=\"manjunath-tadahal\"><img src=\"/wp-content/uploads/2026/11/Manjunath-Tadahal.webp\" alt=\"Manjunath Tadahal, Director, India Operations\" width=\"337\" height=\"337\" loading=lazy decoding=\"async\"><h3>Manjunath Tadahal</h3><p>Director, India Operations</p></article><article class=\"person\" id=\"ankit-kedia\"><img src=\"/wp-content/uploads/2026/12/VP-Sales-Global-Ankit-Kedia.webp\" alt=\"Ankit Kedia, VP Sales, Global\" width=\"300\" height=\"300\" loading=lazy decoding=\"async\"><h3>Ankit Kedia</h3><p>VP Sales, Global</p></article></div>",
+        "_title": "Team"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0107ce4",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec sec-alt",
+    "html_tag": "section",
+    "_title": "Certifications"
+   },
+   "elements": [
+    {
+     "id": "66ecb65",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "32530f4",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "f064d48",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "bdb5d45",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Credentials",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "f890ded",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Certifications We Boast",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "764ce41",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Our team holds industry-recognised certifications across Salesforce, Zoho, and enterprise platforms — ensuring every engagement is backed by proven technical expertise.</p>",
+            "_css_classes": "sec-intro"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "e8ba99d",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"certs\"><div class=\"cert-acc\"><p class=\"cap-h\">Salesforce Accredited Partner</p><ul><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/salesforce-partner.webp\" alt=\"Salesforce Accredited Partner\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/accredited-sales.webp\" alt=\"Salesforce Accredited: Sales\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/accredited-agentforce-service.webp\" alt=\"Salesforce Accredited: Agentforce Service\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/accredited-small-business.webp\" alt=\"Salesforce Accredited: Small Business\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li></ul></div><div class=\"cert-team\"><p class=\"cap-h\">Team Certifications</p><ul><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/sales-cloud-consultant.webp\" alt=\"Sales Cloud Consultant\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/service-cloud-consultant.webp\" alt=\"Service Cloud Consultant\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/field-service-consultant.webp\" alt=\"Field Service Consultant\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/experience-cloud-consultant.webp\" alt=\"Experience Cloud Consultant\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/administrator.webp\" alt=\"Administrator\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/platform-app-builder.webp\" alt=\"Platform App Builder\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/platform-developer-1.webp\" alt=\"Platform Developer I\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/platform-developer-2.webp\" alt=\"Platform Developer II\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/application-architect.webp\" alt=\"Application Architect\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/data-architect.webp\" alt=\"Data Architect\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/sharing-visibility-architect.webp\" alt=\"Sharing and Visibility Architect\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/identity-access-management-architect.webp\" alt=\"Identity and Access Management Architect\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/ai-associate.webp\" alt=\"AI Associate\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/ai-specialist.webp\" alt=\"AI Specialist\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/cpq-specialist.webp\" alt=\"CPQ Specialist\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/marketing-cloud-account-engagement-specialist.webp\" alt=\"Marketing Cloud Account Engagement Specialist\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/manufacturing-cloud-accredited.webp\" alt=\"Manufacturing Cloud Accredited Professional\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li><li><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/certs/platform-x.webp\" alt=\"Platform certification\" width=\"120\" height=\"120\" loading=\"lazy\" decoding=\"async\"></li></ul></div></div>",
+        "_title": "Certifications"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e572147",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec careers",
+    "html_tag": "section",
+    "_title": "Careers"
+   },
+   "elements": [
+    {
+     "id": "8c0f5f9",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "3f3b319",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx careers-card"
+       },
+       "elements": [
+        {
+         "id": "7dc9415",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Grow Your Career",
+          "header_size": "p",
+          "_css_classes": "eyebrow tx"
+         },
+         "elements": []
+        },
+        {
+         "id": "6d66835",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "We're a community of innovators, problem solvers, and dreamers.",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "47593eb",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>We take pride in delivering top-tier Salesforce solutions to our clients, helping businesses of all sizes thrive in today's fast-paced digital landscape.</p>",
+          "_css_classes": "sec-intro"
+         },
+         "elements": []
+        },
+        {
+         "id": "45a648a",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-gold btn-lg\" href=\"https://careers.simpliigence.com/jobs/Careers\" rel=\"noopener\">Join Our Team <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1e7c6bb",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec faq",
+    "html_tag": "section",
+    "_title": "FAQ"
+   },
+   "elements": [
+    {
+     "id": "c13bbbe",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap faq-in"
+     },
+     "elements": [
+      {
+       "id": "fe36d41",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx faq-head"
+       },
+       "elements": [
+        {
+         "id": "927eba0",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "FAQ",
+          "header_size": "p",
+          "_css_classes": "eyebrow tx"
+         },
+         "elements": []
+        },
+        {
+         "id": "101d1ba",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Frequently Asked Questions",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "7e85db4",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "7f20cae",
+       "elType": "widget",
+       "widgetType": "accordion",
+       "settings": {
+        "tabs": [
+         {
+          "_id": "1adb414",
+          "tab_title": "When was Simpliigence founded?",
+          "tab_content": "<p>Simpliigence was founded in 2020.</p>"
+         },
+         {
+          "_id": "1a51c47",
+          "tab_title": "Who leads Simpliigence?",
+          "tab_content": "<p>Raghu Seetharam (Founder &amp; CEO), Vivin Deshpande (Co-founder &amp; CTO) and Sudha R (Co-founder), with a leadership team across the US, Canada, and India.</p>"
+         },
+         {
+          "_id": "c8af5f4",
+          "tab_title": "Which Salesforce accreditations does Simpliigence hold?",
+          "tab_content": "<p>Simpliigence is a Salesforce Accredited Partner in Sales, Agentforce Services, and Small Business, and the team holds Salesforce certifications from Administrator to Application, Data and Sharing &amp; Visibility Architect.</p>"
+         },
+         {
+          "_id": "188c13a",
+          "tab_title": "How many projects has Simpliigence delivered?",
+          "tab_content": "<p>300+ successful projects across 9+ industries, for 125+ clients.</p>"
+         }
+        ],
+        "faq_schema": "yes",
+        "title_html_tag": "h3",
+        "icon_align": "right",
+        "selected_icon": {
+         "value": "fas fa-plus",
+         "library": "fa-solid"
+        },
+        "selected_active_icon": {
+         "value": "fas fa-minus",
+         "library": "fa-solid"
+        },
+        "_css_classes": "faq-acc"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2003251",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec cta-sec",
+    "html_tag": "section",
+    "_title": "Call to action"
+   },
+   "elements": [
+    {
+     "id": "7b11ca6",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "dd1f0dd",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx cta"
+       },
+       "elements": [
+        {
+         "id": "bc6e5be",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<svg class=\"cta-cloud\" aria-hidden=\"true\"><use href=\"#i-cloudfill\"/></svg>",
+          "_title": "Cloud"
+         },
+         "elements": []
+        },
+        {
+         "id": "15726f4",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Build What Matters, By Design.",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "48fc68d",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-gold btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

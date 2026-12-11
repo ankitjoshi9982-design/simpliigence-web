@@ -1,0 +1,214 @@
+{
+ "https://simpliigence.com/": {
+  "title": "Salesforce Consulting Partner | Implementation & Managed Services",
+  "desc": "Simpliigence is a leading Salesforce consulting partner offering end-to-end Salesforce implementation services, managed services, and ERP integration. Talk to a Solution Architect today."
+ },
+ "https://simpliigence.com/expertise/": {
+  "title": "Salesforce Industry Solutions | Construction, Manufacturing & Financial Services | Simpliigence",
+  "desc": "Simpliigence delivers Salesforce industry solutions for construction, manufacturing, financial services, and more. Expert Salesforce revenue cloud consulting, managed services, and end-to-end implementation."
+ },
+ "https://simpliigence.com/expertise/concierge-by-design/": {
+  "title": "Salesforce Managed Services | Concierge Support Partner",
+  "desc": "Simpliigence offers flexible Salesforce managed services with embedded consultants, a fractional Salesforce architect, and ongoing platform optimization. Your trusted Salesforce support partner, on demand."
+ },
+ "https://simpliigence.com/expertise/enterprise-by-design/": {
+  "title": "Enterprise Salesforce Consulting | Digital Transformation & System Modernization | Simpliigence",
+  "desc": "Simpliigence delivers enterprise Salesforce consulting for global organizations — covering digital transformation, system modernization, data governance, AI readiness, and performance optimization."
+ },
+ "https://simpliigence.com/insights/": {
+  "title": "Salesforce Insights",
+  "desc": "Explore insights on Salesforce architecture, integrations, enterprise operations, and platform design from the Simpliigence team."
+ },
+ "https://simpliigence.com/privacy-policy/": {
+  "title": "Privacy Policy | Simpliigence",
+  "desc": "Read Simpliigence's Privacy Policy to learn what personal data we collect, how we use and protect it, who we share it with, and the rights you have over your information."
+ },
+ "https://simpliigence.com/simpliigence-by-design/": {
+  "title": "Salesforce Architecture Consulting | Simpliigence By Design",
+  "desc": "Discover the Simpliigence By Design approach to Salesforce architecture consulting, helping enterprises design scalable platforms aligned with real business operations."
+ },
+ "https://simpliigence.com/talk-to-a-solution-architect/": {
+  "title": "Talk to a Salesforce Solution Architect",
+  "desc": "Connect with a Salesforce consulting partner to discuss architecture, integrations, and managed services for your enterprise platform."
+ },
+ "https://simpliigence.com/expertise/salesforce-by-design/": {
+  "title": "Salesforce Implementation Partner | Customization & Integration Services",
+  "desc": "Simpliigence is a trusted Salesforce implementation partner offering customization services, Lightning implementation, data migration strategy, and end-to-end Salesforce project management. Get started today."
+ },
+ "https://simpliigence.com/expertise/placement-by-design/": {
+  "title": "Enterprise IT Staffing for AI, Cloud & Engineering Talent | Simpliigence",
+  "desc": "Open tech roles stall AI, security and modernization work. Simpliigence places pre-vetted AI/ML, .NET, Java, cloud, security and Salesforce talent on contract, contract-to-hire or direct hire."
+ },
+ "https://simpliigence.com/about-simpliigence/": {
+  "title": "About Simpliigence | Salesforce Consulting Company",
+  "desc": "Learn about Simpliigence, a Salesforce consulting company helping enterprises design scalable platforms through architecture-first thinking."
+ },
+ "https://simpliigence.com/customers/": {
+  "title": "Customers | Salesforce Consulting Client Success",
+  "desc": "Discover how organizations partner with Simpliigence to design, implement, and operate scalable Salesforce platforms."
+ },
+ "https://simpliigence.com/why-do-businesses-need-crm/": {
+  "title": "Why do businesses need CRM? - Simpliigence",
+  "desc": "Learn the importance of customer relationship management (CRM) for businesses and how it improves customer relationships, enhances workflows"
+ },
+ "https://simpliigence.com/salesforce-and-quickbooks-integration/": {
+  "title": "Effortless Salesforce and QuickBooks Integration for SMBs - Simpliigence",
+  "desc": "Salesforce and QuickBooks Integration for SMBs. You can streamline your workflow, free up valuable time to focus on growing your business."
+ },
+ "https://simpliigence.com/salesforce-consulting-partner/": {
+  "title": "Best Salesforce Consulting Partner - Tips to choose right partner",
+  "desc": "Find the best Salesforce consulting partner to maximize your investment with expert implementation, customization & ongoing business support."
+ },
+ "https://simpliigence.com/salesforce-gmail-integration/": {
+  "title": "Salesforce Gmail Integration - Easy Steps to Get Started",
+  "desc": "Salesforce Gmail integration made simple with easy steps. Connect emails, track communications, and boost productivity effortlessly"
+ },
+ "https://simpliigence.com/salesforce-appexchange-document-generation/": {
+  "title": "Simplifying Document Generation with Salesforce AppExchange",
+  "desc": "Simplify document generation using Salesforce AppExchange. Explore easy tools that make managing and creating documents faster and efficient"
+ },
+ "https://simpliigence.com/salesforce-quickbooks-online-integration/": {
+  "title": "Salesforce and QuickBooks Online Integration",
+  "desc": "Connect Salesforce with QuickBooks Online integration to sync data, automate workflows, simplify financial management for smoother business"
+ },
+ "https://simpliigence.com/field-service-lightning-setup/": {
+  "title": "Field Service Lightning in Salesforce - How to Enable?",
+  "desc": "Salesforce Field Service Lightning is all-in-one platform for managing field services. Simpliigence is go-to partner for Salesforce support"
+ },
+ "https://simpliigence.com/salesforce-agentforce/": {
+  "title": "How to Setup Agentforce in Salesforce - Complete Guide",
+  "desc": "Salesforce Agentforce is an AI-powered solution. It helps organizations build, customize, & deploy AI agents while integrating with Salesforce"
+ },
+ "https://simpliigence.com/quickbooks-online-vs-desktop/": {
+  "title": "QuickBooks Online vs Desktop - Key Differences",
+  "desc": "QuickBooks Online vs Desktop understand the differences, compare features, pricing & usability to find the right fit for your business"
+ },
+ "https://simpliigence.com/migrating-to-quickbooks-online/": {
+  "title": "Migrating to QuickBooks Online - Easy steps Explained",
+  "desc": "This article covers the easy steps for migrating to QuickBooks Online, helping SMBs make a smooth accounting transition"
+ },
+ "https://simpliigence.com/salesforce-servicecloud/": {
+  "title": "Salesforce Service Cloud – Enhance Customer Support Effortlessly",
+  "desc": "Salesforce Service Cloud enhances customer support with automation, AI insights, and seamless case management for improved service efficiency"
+ },
+ "https://simpliigence.com/salesforce-servicemax/": {
+  "title": "Salesforce ServiceMax – Achieve Field Service Excellence",
+  "desc": "Salesforce ServiceMax is a prominent field service management solution, helps optimize field service operations, enhance efficiency"
+ },
+ "https://simpliigence.com/softphone-integration-with-salesforce/": {
+  "title": "Softphone integration with salesforce - Easy steps Explained",
+  "desc": "Softphone integration with Salesforce simplifies communication, improves call management, and boosts productivity for better customer service"
+ },
+ "https://simpliigence.com/construction-operations-management-operational-control/": {
+  "title": "Salesforce for Construction: Why Growing Companies Lose Operational Control",
+  "desc": "Salesforce for construction companies — how structured CRM design solves the coordination problems that slow scaling contractors and trades businesses."
+ },
+ "https://simpliigence.com/salesforce-managed-services-for-enterprise/": {
+  "title": "Salesforce Managed Services for Enterprise Stability | Simpliigence",
+  "desc": "As Salesforce becomes core to operations, stability depends on governance. See how enterprises use managed services to maintain reliability as complexity grows."
+ },
+ "https://simpliigence.com/salesforce-for-financial-operations/": {
+  "title": "Salesforce for Financial Operations: Why Architecture Matters",
+  "desc": "Salesforce for financial operations requires strong architecture to manage revenue lifecycle, integrations, and automation. Learn how design-first systems improve scalability and reporting."
+ },
+ "https://simpliigence.com/ai-readiness-in-manufacturing/": {
+  "title": "AI Readiness in Manufacturing: Building Structured Operations for Real Business Impact",
+  "desc": "Discover how structured operations, connected systems, and AI readiness help manufacturing companies improve revenue predictability, margin performance, and operational efficiency."
+ },
+ "https://simpliigence.com/financial-impact-framework-for-manufacturing-operations/": {
+  "title": "The Financial Impact Framework: How Operational Structure Drives Business Outcomes",
+  "desc": "Discover how the financial impact framework for manufacturing operations improves revenue predictability, margin performance, and operational efficiency."
+ },
+ "https://simpliigence.com/ai-readiness-maturity-model-for-manufacturing/": {
+  "title": "The AI Readiness Maturity Model for Manufacturing",
+  "desc": "Explore the AI readiness maturity model for manufacturing operations and how structured systems improve operational efficiency."
+ },
+ "https://simpliigence.com/purchased-salesforce-recently-now-whats-next/": {
+  "title": "Salesforce for Small Business: What to Do After You Buy",
+  "desc": "Just bought Salesforce? Get real value from Salesforce for small business with process automation, dashboards, integrations and practical growth tips."
+ },
+ "https://simpliigence.com/einstein-activity-capture-in-salesforce/": {
+  "title": "Einstein Activity Capture: Salesforce Setup Guide",
+  "desc": "Set up Einstein Activity Capture in Salesforce step by step. Auto-sync Outlook and Gmail emails, meetings and contacts to keep your CRM data complete."
+ },
+ "https://simpliigence.com/mastering-document-generation-a-one-stop-technical-guide-your-smb/": {
+  "title": "Salesforce Document Automation: Technical Guide for SMBs",
+  "desc": "Salesforce document automation for SMBs: create quotes, invoices and contracts automatically. See how it works, the ROI, use cases and a rollout plan."
+ },
+ "https://simpliigence.com/simpliigence-by-design-why-simplicity-is-future-of-intelligent-salesforce-architecture/": {
+  "title": "Salesforce Architecture: Why Simplicity Wins | Simpliigence",
+  "desc": "Why simple Salesforce architecture is the smartest long-term strategy, and how Simpliigence by Design cuts technical debt and gets your org ready for AI."
+ },
+ "https://simpliigence.com/are-your-most-valuable-commercial-relationships-trapped-in-unstructured-data/": {
+  "title": "Are Your Commercial Relationships Trapped in Unstructured Data?",
+  "desc": ".Learn how intentional commercial-data design connects Sales, Delivery, Service and Finance, improves financial outcomes, and prepares your business for AI-driven revenue management."
+ },
+ "https://simpliigence.com/agentforce-strategy-enterprise-salesforce/": {
+  "title": "Agentforce Strategy for Enterprise Salesforce: Complete Implementation Guide",
+  "desc": "Learn how to build an effective Agentforce strategy for Enterprise Salesforce. Discover best practices for data readiness, architecture, AI agents, and scalable automation to improve business outcomes."
+ },
+ "https://simpliigence.com/agentforce-architecture-before-deployment/": {
+  "title": "Agentforce Architecture: A Guide for IT Leaders",
+  "desc": "Agentforce deployment depends on more than agent configuration. Learn how IT leaders can design the data, integration, security, governance, and testing foundation for reliable AI agents"
+ },
+ "https://simpliigence.com/category/agentforce-architecture/": {
+  "title": "Agentforce Architecture Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/agentforce-strategy-for-enterprise-salesforce/": {
+  "title": "Agentforce Strategy for Enterprise Salesforce Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/ai-readiness-in-manufacturing/": {
+  "title": "AI readiness in manufacturing Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/business/": {
+  "title": "Business Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/commercial-data-strategy/": {
+  "title": "Commercial Data Strategy Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/construction-operations-management/": {
+  "title": "Construction Operations Management Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/crm-for-smbs/": {
+  "title": "CRM for SMBs Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/document-generation/": {
+  "title": "Document Generation Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/operational-structure-and-financial-performance/": {
+  "title": "operational structure and financial performance Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/quickbooks/": {
+  "title": "QuickBooks Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/salesforce-concierge-services/": {
+  "title": "Salesforce Concierge Services Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/salesforce-for-financial-operations/": {
+  "title": "Salesforce for Financial Operations Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/the-ai-readiness-maturity-model-for-manufacturing/": {
+  "title": "The AI Readiness Maturity Model for Manufacturing Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/category/uncategorized/": {
+  "title": "Uncategorized Archives | Simpliigence",
+  "desc": ""
+ },
+ "https://simpliigence.com/author/simpliigence/": {
+  "title": "simpliigence, Author at Simpliigence",
+  "desc": ""
+ }
+}

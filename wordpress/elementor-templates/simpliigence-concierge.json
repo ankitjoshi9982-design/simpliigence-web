@@ -1,0 +1,741 @@
+{
+ "version": "0.4",
+ "title": "Simpliigence – Concierge By Design",
+ "type": "page",
+ "page_settings": {
+  "template": "elementor_header_footer",
+  "hide_title": "yes"
+ },
+ "content": [
+  {
+   "id": "dde1209",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx phero",
+    "html_tag": "section",
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "7a12d14",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class=\"ph-sky\" aria-hidden=\"true\"><span class=\"ph-glow\"></span></div>",
+      "_title": "Sky"
+     },
+     "elements": []
+    },
+    {
+     "id": "89b1584",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap ph-in"
+     },
+     "elements": [
+      {
+       "id": "f33d42d",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/expertise/\">Expertise</a></li><li><span aria-current=\"page\">Concierge By Design</span></li></ol></nav>",
+        "_title": "Breadcrumbs"
+       },
+       "elements": []
+      },
+      {
+       "id": "473328e",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Concierge By Design",
+        "header_size": "p",
+        "_css_classes": "eyebrow tx"
+       },
+       "elements": []
+      },
+      {
+       "id": "bbb8e38",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Aligning Technology Enhancements With Business Goals <em>Your Dedicated Salesforce Support Partner</em>",
+        "header_size": "h1",
+        "_css_classes": "ph-h1"
+       },
+       "elements": []
+      },
+      {
+       "id": "47f8912",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Short-term tasks (prescribed by you) + long-term strategy (with our partnership).</p>",
+        "_css_classes": "ph-lede"
+       },
+       "elements": []
+      },
+      {
+       "id": "56775e3",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Our Salesforce managed services are built for growing businesses that need flexible scaling support. Whether you're automating your first workflow or building toward AI-ready architecture, our Salesforce support partner model meets you where you are with embedded Salesforce consultants and a fractional Salesforce architect available on demand.</p>",
+        "_css_classes": "ph-more"
+       },
+       "elements": []
+      },
+      {
+       "id": "95b7824",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"ctas\"><a class=\"btn btn-primary btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a><a class=\"btn btn-ghost btn-lg\" href=\"/wp-content/uploads/2026/05/Concierge-Services.pdf\" download>Download PDF <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-download\"/></svg></a></div>",
+        "_title": "Buttons"
+       },
+       "elements": []
+      },
+      {
+       "id": "56fb703",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<nav class=\"svc-chips\" aria-label=\"By Design services\"><a href=\"/expertise/enterprise-by-design/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-globe\"/></svg>Enterprise By Design</a><a href=\"/expertise/concierge-by-design/\" aria-current=page><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-headset\"/></svg>Concierge By Design</a><a href=\"/expertise/salesforce-by-design/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-cloud\"/></svg>Salesforce By Design</a><a href=\"/expertise/placement-by-design/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg>Placement By Design</a></nav>",
+        "_title": "Service links"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "92633fb",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Our Approach"
+   },
+   "elements": [
+    {
+     "id": "8558d32",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "f917d5d",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "8de7cb5",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "1f06175",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Our Approach",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "a08ae75",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "[Capability + Bandwidth] On Demand",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "1db8db7",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"cards cols-3\"><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-headset\"/></svg></span><h3>Expert support when it's needed</h3><p>Embedded Salesforce consultants and a fractional Salesforce architect ready to step in quickly when additional capability is required; from architecture guidance to day-to-day Salesforce platform optimization.</p></article><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-scale\"/></svg></span><h3>Capacity that adapts to your workload</h3><p>Workloads change. Support can scale up or down depending on project demand, internal bandwidth, or hiring gaps.</p></article><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-flex\"/></svg></span><h3>Simple engagement model</h3><p>Work moves forward based on real needs; without long-term retainers or rigid commitments.</p></article></div>",
+        "_title": "Cards"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c9dc571",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec steps-sec",
+    "html_tag": "section",
+    "_title": "How it Works"
+   },
+   "elements": [
+    {
+     "id": "b0a7e19",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "9b62580",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "a74df26",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "e21aa21",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "How it Works",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "379d713",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<ol class=\"steps\"><li><span class=\"st-n\">01</span><h3>Health Check</h3><p>Digital audit of your platform</p></li><li><span class=\"st-n\">02</span><h3>Onboarding</h3><p>Dedicated account manager + delivery team</p></li><li><span class=\"st-n\">03</span><h3>Kick-Off</h3><p>Stabilize and capture quick wins</p></li><li><span class=\"st-n\">04</span><h3>Ongoing Support</h3><p>Continuous fixes, upgrades &amp; advice</p></li><li><span class=\"st-n\">05</span><h3>Simple Billing</h3><p>Clear reporting and monthly invoicing</p></li></ol>",
+        "_title": "Steps"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3215315",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec usecases",
+    "html_tag": "section",
+    "_title": "Use Cases"
+   },
+   "elements": [
+    {
+     "id": "8af3f36",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap split"
+     },
+     "elements": [
+      {
+       "id": "fcdc227",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx split-main"
+       },
+       "elements": [
+        {
+         "id": "a0def0b",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Use Cases",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "c96699b",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<ul class=\"checks cols-2\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Reporting &amp; dashboard development</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Workflow automation &amp; Flow Builder</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Calendar &amp; scheduling logic</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Salesforce org health audits &amp; cleanup</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Maintenance and advanced reports</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Quote-to-service mapping</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Data model optimization &amp; field rationalization</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Integration assistance (email, QuickBooks, softphone)</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>User training, admin support &amp; task management</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>And many more…</span></li></ul>",
+          "_title": "Use cases list"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "f252da7",
+       "elType": "widget",
+       "widgetType": "shortcode",
+       "settings": {
+        "shortcode": "[sbd_contact_card pdf=\"/wp-content/uploads/2026/05/Concierge-Services.pdf\" pdf_title=\"Concierge Services PDF\"]",
+        "_css_classes": "split-side"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ee1041b",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec pricing sec-alt",
+    "html_tag": "section",
+    "_title": "Concierge Pricing"
+   },
+   "elements": [
+    {
+     "id": "6d08179",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "323407d",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx pr-head"
+       },
+       "elements": [
+        {
+         "id": "9f4eb93",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx pr-copy"
+         },
+         "elements": [
+          {
+           "id": "4460c8b",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Concierge Pricing",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "e07fbd5",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Support that scales with how you actually work",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "57fdc0a",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>No long-term retainers. Flexible plans that adapt to your needs.</p>",
+            "_css_classes": "sec-intro"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "4e63e93",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<figure class=\"quote quote-sm\"><svg class=\"q-ic\" aria-hidden=\"true\"><use href=\"#i-quote\"/></svg><blockquote><p>After working with a handful of Salesforce implementors, Simpliigence is the first to have integrity with billing, be competitively priced, deliver quick turnarounds, and maintain consistently prompt communication.</p></blockquote><figcaption><span class=\"q-av\">SW</span><span><b>Scott Whitmore</b><small>President, Whitmore Inc</small></span></figcaption></figure>",
+          "_title": "Testimonial"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "3223317",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"plans\"><article class=\"plan\"><h3>Pay-As-You-Go</h3><p class=\"plan-sub\">For when you just need a hand, now and then.</p><p class=\"price\"><b>$99</b><span>/hour</span></p><ul class=\"checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>User maintenance, small enhancements, and UI updates</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Workflows and basic automations</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Reporting support, troubleshooting, and data cleanup</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Billed only for the hours you actually use</span></li></ul><p class=\"plan-best\">Best for teams with the occasional fix or a one-off backlog to clear.</p><a class=\"btn btn-ghost btn-md\" href=\"/talk-to-a-solution-architect/\">Talk to an Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a></article><article class=\"plan plan-feat\"><h3>Unlimited Lite</h3><p class=\"plan-sub\">Everything in Pay-As-You-Go, plus a team that's always on.</p><p class=\"price\"><b>$1,999</b><span>/month</span></p><ul class=\"checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Unlimited admin and enhancement requests (small to medium)</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Reporting designs and basic dashboards</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Quarterly business review</span></li></ul><p class=\"plan-best\">Best for growing teams that need steady, predictable support without hiring a full-time admin.</p><a class=\"btn btn-primary btn-md\" href=\"/talk-to-a-solution-architect/\">Talk to an Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a></article><article class=\"plan\"><h3>Unlimited Full</h3><p class=\"plan-sub\">Our most complete plan, built for orgs where Salesforce runs the business.</p><p class=\"price\"><b>$2,999</b><span>/month</span></p><ul class=\"checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Everything in Unlimited Lite</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Unlimited admin and enhancement requests (all sizes)</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Advanced reporting designs and dashboards</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Monthly business review</span></li></ul><p class=\"plan-best\">Best for teams with an active backlog that want admin, development, and strategic guidance in one place.</p><a class=\"btn btn-ghost btn-md\" href=\"/talk-to-a-solution-architect/\">Talk to an Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a></article></div><div class=\"plan-custom\"><div><h3>Need something different? Let's build it around you.</h3><p>Every business runs Salesforce differently. If none of these fit, tell us what you need and we'll shape a plan and a price around it. No pressure, no long sales cycle.</p></div><div class=\"ctas\"><a class=\"btn btn-gold btn-md\" href=\"mailto:bydesign@simpliigence.com\">Book a Free Health Check</a><a class=\"btn btn-ghost btn-md\" href=\"/talk-to-a-solution-architect/\">Talk to an Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a></div></div><p class=\"plan-note\">Month-to-month. Pause anytime. A full-time Salesforce admin runs about $120k a year. Concierge starts at $99/hour.</p>",
+        "_title": "Pricing plans"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0010196",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Delivery Team Dynamic"
+   },
+   "elements": [
+    {
+     "id": "1625d14",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap split"
+     },
+     "elements": [
+      {
+       "id": "8688758",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx split-main"
+       },
+       "elements": [
+        {
+         "id": "b4442b5",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Delivery Team Dynamic",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "ebc8634",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Backed by our global team of over 125 Salesforce experts, available across time zones and project scopes.</p>",
+          "_css_classes": "sec-intro"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "1b15a47",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<ul class=\"checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Dedicated account manager</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Salesforce business analyst</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Fractional Salesforce architect oversight for strategic accounts — driving ongoing Salesforce platform optimization across your org</span></li></ul>",
+        "_title": "Team list",
+        "_css_classes": "split-side"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "96dfe83",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec faq",
+    "html_tag": "section",
+    "_title": "FAQ"
+   },
+   "elements": [
+    {
+     "id": "0fc68fb",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap faq-in"
+     },
+     "elements": [
+      {
+       "id": "883574b",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx faq-head"
+       },
+       "elements": [
+        {
+         "id": "88ebbb8",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "FAQ",
+          "header_size": "p",
+          "_css_classes": "eyebrow tx"
+         },
+         "elements": []
+        },
+        {
+         "id": "85e2fc7",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Frequently Asked Questions",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "7b32dd2",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "58739e0",
+       "elType": "widget",
+       "widgetType": "accordion",
+       "settings": {
+        "tabs": [
+         {
+          "_id": "1c67750",
+          "tab_title": "How much do Salesforce managed services cost with Simpliigence?",
+          "tab_content": "<p>Concierge By Design starts at $99/hour on Pay-As-You-Go. Unlimited Lite is $1,999/month and Unlimited Full is $2,999/month. Plans are month-to-month and can be paused anytime.</p>"
+         },
+         {
+          "_id": "373bb96",
+          "tab_title": "Is there a long-term contract?",
+          "tab_content": "<p>No. There are no long-term retainers: plans are month-to-month and you can pause anytime.</p>"
+         },
+         {
+          "_id": "8f8bc67",
+          "tab_title": "What does Concierge By Design cover?",
+          "tab_content": "<p>Reporting and dashboards, workflow automation and Flow Builder, org health audits and cleanup, data model optimization, integration assistance (email, QuickBooks, softphone), user training and admin support, and more.</p>"
+         },
+         {
+          "_id": "27397ef",
+          "tab_title": "Who is on the Concierge delivery team?",
+          "tab_content": "<p>A dedicated account manager, a Salesforce business analyst, and fractional Salesforce architect oversight for strategic accounts, backed by over 125 Salesforce experts across time zones.</p>"
+         },
+         {
+          "_id": "89ce047",
+          "tab_title": "How does onboarding work?",
+          "tab_content": "<p>Five steps: a Health Check (digital audit of your platform), Onboarding with a dedicated account manager and delivery team, a Kick-Off to stabilize and capture quick wins, Ongoing Support, and Simple Billing with clear reporting and monthly invoicing.</p>"
+         }
+        ],
+        "faq_schema": "yes",
+        "title_html_tag": "h3",
+        "icon_align": "right",
+        "selected_icon": {
+         "value": "fas fa-plus",
+         "library": "fa-solid"
+        },
+        "selected_active_icon": {
+         "value": "fas fa-minus",
+         "library": "fa-solid"
+        },
+        "_css_classes": "faq-acc"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1075198",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec cta-sec",
+    "html_tag": "section",
+    "_title": "Call to action"
+   },
+   "elements": [
+    {
+     "id": "9ceb491",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "244433a",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx cta"
+       },
+       "elements": [
+        {
+         "id": "bb49b75",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<svg class=\"cta-cloud\" aria-hidden=\"true\"><use href=\"#i-cloudfill\"/></svg>",
+          "_title": "Cloud"
+         },
+         "elements": []
+        },
+        {
+         "id": "9ec1361",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Build What Matters, By Design.",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "ec318d5",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-gold btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "76b2b99",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec ins-strip",
+    "html_tag": "section",
+    "_title": "Articles"
+   },
+   "elements": [
+    {
+     "id": "77fb69e",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "2ebca6c",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "29f72e6",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "a97d982",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Browse Our Articles",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "dc8600c",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/insights/\">All Insights <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Link"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "354aac9",
+       "elType": "widget",
+       "widgetType": "shortcode",
+       "settings": {
+        "shortcode": "[sbd_insights layout=\"cards\" count=\"3\"]"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

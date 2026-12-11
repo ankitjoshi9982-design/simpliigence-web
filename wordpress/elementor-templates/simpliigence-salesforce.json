@@ -1,0 +1,563 @@
+{
+ "version": "0.4",
+ "title": "Simpliigence – Salesforce By Design",
+ "type": "page",
+ "page_settings": {
+  "template": "elementor_header_footer",
+  "hide_title": "yes"
+ },
+ "content": [
+  {
+   "id": "248baf4",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx phero",
+    "html_tag": "section",
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "f85c5e5",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class=\"ph-sky\" aria-hidden=\"true\"><span class=\"ph-glow\"></span></div>",
+      "_title": "Sky"
+     },
+     "elements": []
+    },
+    {
+     "id": "4796800",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap ph-in"
+     },
+     "elements": [
+      {
+       "id": "214d57a",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/expertise/\">Expertise</a></li><li><span aria-current=\"page\">Salesforce By Design</span></li></ol></nav>",
+        "_title": "Breadcrumbs"
+       },
+       "elements": []
+      },
+      {
+       "id": "8512d9b",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Salesforce By Design",
+        "header_size": "p",
+        "_css_classes": "eyebrow tx"
+       },
+       "elements": []
+      },
+      {
+       "id": "c150441",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Architected For Trust <em>Designed for what's next</em>",
+        "header_size": "h1",
+        "_css_classes": "ph-h1"
+       },
+       "elements": []
+      },
+      {
+       "id": "385a755",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Full-lifecycle delivery model built for growth-stage and mid-market businesses. As your dedicated Salesforce implementation partner, we deliver Salesforce customization services and Salesforce integration services aligned to your actual processes so teams adopt it and results show up.</p>",
+        "_css_classes": "ph-lede"
+       },
+       "elements": []
+      },
+      {
+       "id": "35e0e4a",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"ctas\"><a class=\"btn btn-primary btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a><a class=\"btn btn-ghost btn-lg\" href=\"/wp-content/uploads/2026/05/salesfoce-by-design.pdf\" download>Download PDF <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-download\"/></svg></a></div>",
+        "_title": "Buttons"
+       },
+       "elements": []
+      },
+      {
+       "id": "e068bf3",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<nav class=\"svc-chips\" aria-label=\"By Design services\"><a href=\"/expertise/enterprise-by-design/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-globe\"/></svg>Enterprise By Design</a><a href=\"/expertise/concierge-by-design/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-headset\"/></svg>Concierge By Design</a><a href=\"/expertise/salesforce-by-design/\" aria-current=page><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-cloud\"/></svg>Salesforce By Design</a><a href=\"/expertise/placement-by-design/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg>Placement By Design</a></nav>",
+        "_title": "Service links"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d7809f6",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Our Approach"
+   },
+   "elements": [
+    {
+     "id": "dd3627b",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "d049dae",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "f40528d",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "aa22312",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Our Approach",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "2f49d46",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Full-lifecycle Salesforce implementation",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "5aa81a7",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"cards cols-2\"><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-bolt\"/></svg></span><h3>Scale &amp; automation</h3><p>Approvals, renewals, and service handoffs are streamlined through structured workflows, enabling teams to scale operations with greater consistency.</p></article><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-flow\"/></svg></span><h3>Plan-to-run model</h3><p>Governance, documentation, and enablement ensure teams can confidently operate and evolve the platform as the business grows.</p></article><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-target\"/></svg></span><h3>Business-aligned setup</h3><p>Sales, service, and revenue workflows are structured around the full customer lifecycle through our Salesforce customization services, ensuring the platform supports how teams actually operate.</p></article><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-plug\"/></svg></span><h3>Smart integrations</h3><p>ERP, finance, marketing, and operational systems are connected via our Salesforce integration services — creating a unified, real-time flow of business data and anchoring every Salesforce project management engagement.</p></article></div>",
+        "_title": "Cards"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "da40d75",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec steps-sec",
+    "html_tag": "section",
+    "_title": "How it Works"
+   },
+   "elements": [
+    {
+     "id": "578f462",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "d4f5902",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "ce237be",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "475361f",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "How it Works",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "2bf6f40",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<ol class=\"steps\"><li><span class=\"st-n\">01</span><h3>Health Check</h3><p>Digital audit of your platform</p></li><li><span class=\"st-n\">02</span><h3>Onboarding</h3><p>Dedicated account manager + delivery team</p></li><li><span class=\"st-n\">03</span><h3>Kick-Off</h3><p>Stabilize and capture quick wins</p></li><li><span class=\"st-n\">04</span><h3>Ongoing Support</h3><p>Continuous fixes, upgrades &amp; advice</p></li><li><span class=\"st-n\">05</span><h3>Simple Billing</h3><p>Clear reporting and monthly invoicing</p></li></ol>",
+        "_title": "Steps"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "128ba2d",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec usecases",
+    "html_tag": "section",
+    "_title": "Use Cases"
+   },
+   "elements": [
+    {
+     "id": "8185e6b",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap split"
+     },
+     "elements": [
+      {
+       "id": "c795c31",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx split-main"
+       },
+       "elements": [
+        {
+         "id": "b57c835",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Use Cases",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "d30f3fd",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<ul class=\"checks cols-2\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Sales Cloud setup and optimization</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Service Cloud and omni-channel deployment</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Field Service Lightning implementation</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Revenue Cloud (CPQ, billing)</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Marketing Cloud &amp; MCAE integration</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Data model design and reporting</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>AI/analytics dashboards</span></li></ul>",
+          "_title": "Use cases list"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "4019c39",
+       "elType": "widget",
+       "widgetType": "shortcode",
+       "settings": {
+        "shortcode": "[sbd_contact_card pdf=\"/wp-content/uploads/2026/05/salesfoce-by-design.pdf\" pdf_title=\"Salesforce By Design PDF\"]",
+        "_css_classes": "split-side"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e3558e6",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec faq",
+    "html_tag": "section",
+    "_title": "FAQ"
+   },
+   "elements": [
+    {
+     "id": "97c1431",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap faq-in"
+     },
+     "elements": [
+      {
+       "id": "cac8437",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx faq-head"
+       },
+       "elements": [
+        {
+         "id": "bfd1751",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "FAQ",
+          "header_size": "p",
+          "_css_classes": "eyebrow tx"
+         },
+         "elements": []
+        },
+        {
+         "id": "5f73056",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Frequently Asked Questions",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "eab58e5",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "51a98b7",
+       "elType": "widget",
+       "widgetType": "accordion",
+       "settings": {
+        "tabs": [
+         {
+          "_id": "00a811c",
+          "tab_title": "What is Salesforce By Design?",
+          "tab_content": "<p>A full-lifecycle Salesforce implementation model for growth-stage and mid-market businesses, covering customization, integration, governance, and enablement aligned to your actual processes.</p>"
+         },
+         {
+          "_id": "b566a6e",
+          "tab_title": "Which Salesforce products does Simpliigence implement?",
+          "tab_content": "<p>Sales Cloud, Service Cloud with omni-channel, Field Service Lightning, Revenue Cloud (CPQ, billing), Marketing Cloud and MCAE, plus data model design, reporting, and AI/analytics dashboards.</p>"
+         },
+         {
+          "_id": "150fba5",
+          "tab_title": "Can Simpliigence integrate Salesforce with our ERP and finance systems?",
+          "tab_content": "<p>Yes. ERP, finance, marketing, and operational systems are connected through our Salesforce integration services, creating a unified, real-time flow of business data.</p>"
+         },
+         {
+          "_id": "faa51d6",
+          "tab_title": "What happens after go-live?",
+          "tab_content": "<p>Our plan-to-run model includes governance, documentation, and enablement, so your teams can confidently operate and evolve the platform as the business grows.</p>"
+         }
+        ],
+        "faq_schema": "yes",
+        "title_html_tag": "h3",
+        "icon_align": "right",
+        "selected_icon": {
+         "value": "fas fa-plus",
+         "library": "fa-solid"
+        },
+        "selected_active_icon": {
+         "value": "fas fa-minus",
+         "library": "fa-solid"
+        },
+        "_css_classes": "faq-acc"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1428225",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec cta-sec",
+    "html_tag": "section",
+    "_title": "Call to action"
+   },
+   "elements": [
+    {
+     "id": "269b3fc",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "a72a0a6",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx cta"
+       },
+       "elements": [
+        {
+         "id": "9289326",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<svg class=\"cta-cloud\" aria-hidden=\"true\"><use href=\"#i-cloudfill\"/></svg>",
+          "_title": "Cloud"
+         },
+         "elements": []
+        },
+        {
+         "id": "a3d25bd",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Build What Matters, By Design.",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "f9e5317",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-gold btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0715dc",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec ins-strip",
+    "html_tag": "section",
+    "_title": "Articles"
+   },
+   "elements": [
+    {
+     "id": "d5bdff0",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "7df5b43",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "4d6e03a",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "1b346d6",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Browse Our Articles",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "0c8a6db",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/insights/\">All Insights <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Link"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "82b4992",
+       "elType": "widget",
+       "widgetType": "shortcode",
+       "settings": {
+        "shortcode": "[sbd_insights layout=\"cards\" count=\"3\"]"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

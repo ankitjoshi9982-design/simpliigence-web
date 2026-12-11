@@ -1,0 +1,489 @@
+{
+ "version": "0.4",
+ "title": "Simpliigence – Talk to a Solution Architect",
+ "type": "page",
+ "page_settings": {
+  "template": "elementor_header_footer",
+  "hide_title": "yes"
+ },
+ "content": [
+  {
+   "id": "a6a905b",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx phero ph-contact",
+    "html_tag": "section",
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "80eb115",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class=\"ph-sky\" aria-hidden=\"true\"><span class=\"ph-glow\"></span></div>",
+      "_title": "Sky"
+     },
+     "elements": []
+    },
+    {
+     "id": "ccc6c6a",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap ph-in ph-split"
+     },
+     "elements": [
+      {
+       "id": "a03bdb5",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx ph-copy"
+       },
+       "elements": [
+        {
+         "id": "31da772",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><span aria-current=\"page\">Talk to a Solution Architect</span></li></ol></nav>",
+          "_title": "Breadcrumbs"
+         },
+         "elements": []
+        },
+        {
+         "id": "745b75c",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Architecture Review — By Design",
+          "header_size": "p",
+          "_css_classes": "eyebrow tx"
+         },
+         "elements": []
+        },
+        {
+         "id": "a6eb772",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "A 20-minute conversation is designed to help you evaluate:",
+          "header_size": "h1",
+          "_css_classes": "ph-h1"
+         },
+         "elements": []
+        },
+        {
+         "id": "53e868d",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Growth creates opportunity. It also creates structural decisions.</p>",
+          "_css_classes": "ph-lede"
+         },
+         "elements": []
+        },
+        {
+         "id": "eb2f211",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<ul class=\"checks ph-checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Prioritization clarity</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Roadmap alignment</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Governance structure</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Technical debt exposure</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>AI readiness foundations</span></li></ul>",
+          "_title": "Details"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "489be49",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx ph-side"
+       },
+       "elements": [
+        {
+         "id": "cbdb567",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx ph-form",
+          "html_tag": "aside",
+          "_title": "Form"
+         },
+         "elements": [
+          {
+           "id": "9c235c3",
+           "elType": "widget",
+           "widgetType": "html",
+           "settings": {
+            "html": "<p class=\"form-h\">Talk to a Solution Architect</p>",
+            "_title": "Form title"
+           },
+           "elements": []
+          },
+          {
+           "id": "30192d0",
+           "elType": "widget",
+           "widgetType": "shortcode",
+           "settings": {
+            "shortcode": "[fluentform id=\"3\"]",
+            "_css_classes": "form-sc"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "647c15c",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Credibility"
+   },
+   "elements": [
+    {
+     "id": "10b788f",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "6cbbc09",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "5e42875",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "381cad7",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Credibility",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "aedcd46",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Architects, By Design",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "d510902",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Most teams know the platform. Ours knows the industries it serves.</p>",
+            "_css_classes": "sec-intro"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "064c671",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>We design for what holds up long after go-live. Two decades of CRM work means we catch the pattern before it becomes the problem. Integration and data at scale are where we start, not where we struggle. Governance and security are built in from day one — and we work off a system of levers, so the gains hold.</p>",
+        "_css_classes": "lead-p"
+       },
+       "elements": []
+      },
+      {
+       "id": "f6b6ce4",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"cred\"><div class=\"cred-nums\"><div class=\"stat\"><b>120+</b><span>certifications</span></div><div class=\"stat\"><b>150+</b><span>years of combined CRM experience</span></div><p class=\"cred-note\">We've seen the edge cases. We can build for them.</p></div><div class=\"cred-lists\"><div><p class=\"cap-h\">Connected Architecture</p><ul class=\"tags\"><li>Sales</li><li>Service</li><li>Revenue</li><li>Field Service</li><li>Data 360</li><li>Contract Management</li><li>MCP</li></ul><p class=\"cred-sub\">Across our core verticals, we've built deep enough to know what generic implementation gets wrong.</p></div><div><h3 class=\"cap-h\">Industry Expertise</h3><ul class=\"tags\"><li>Financial Services</li><li>Manufacturing</li><li>Construction</li><li>Consumer Goods</li><li>Health &amp; Life Sciences</li><li>Data &amp; Infrastructure</li></ul></div></div></div>",
+        "_title": "Credibility"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8b02272",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec sec-alt",
+    "html_tag": "section",
+    "_title": "What Happens Next"
+   },
+   "elements": [
+    {
+     "id": "45c826a",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "34c05f5",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "87fbcc8",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "dbe4581",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "What Happens Next",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "73c4b74",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<ol class=\"steps steps-3\"><li><span class=\"st-n\">01</span><p>We send you an email or propose a meeting.</p></li><li><span class=\"st-n\">02</span><p>We review your environment and business context together.</p></li><li><span class=\"st-n\">03</span><p>We discuss structure, predictability, and next steps.</p></li></ol><div class=\"no-list\"><ul class=\"tags tags-x\"><li>No pitch deck</li><li>No obligation</li><li>No generic discovery script</li></ul><h3>Just a focused architectural lens, By Design</h3></div>",
+        "_title": "Steps"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "76bb6e7",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Direct Line to Leadership"
+   },
+   "elements": [
+    {
+     "id": "1e78707",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "eb2f362",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "47e19ba",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "ec2434f",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Direct Line to Leadership",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "0635653",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"leads\"><a class=\"lead\" href=\"mailto:raghu.seetharam@simpliigence.com\"><span class=\"q-av\">RS</span><span><h3>Raghu Seetharam</h3><small>raghu.seetharam@simpliigence.com</small></span><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-mail\"/></svg></a><a class=\"lead\" href=\"mailto:scott.murray@simpliigence.com\"><span class=\"q-av\">SM</span><span><h3>Scott Murray</h3><small>scott.murray@simpliigence.com</small></span><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-mail\"/></svg></a></div>",
+        "_title": "Leaders"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2cdf9f2",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec faq",
+    "html_tag": "section",
+    "_title": "FAQ"
+   },
+   "elements": [
+    {
+     "id": "6ea3497",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap faq-in"
+     },
+     "elements": [
+      {
+       "id": "96719fb",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx faq-head"
+       },
+       "elements": [
+        {
+         "id": "9316d67",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "FAQ",
+          "header_size": "p",
+          "_css_classes": "eyebrow tx"
+         },
+         "elements": []
+        },
+        {
+         "id": "22e5918",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Frequently Asked Questions",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "0bed7c6",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "85471e0",
+       "elType": "widget",
+       "widgetType": "accordion",
+       "settings": {
+        "tabs": [
+         {
+          "_id": "2bfdb3f",
+          "tab_title": "What happens in the architecture review?",
+          "tab_content": "<p>A 20-minute conversation that helps you evaluate prioritization clarity, roadmap alignment, governance structure, technical debt exposure, and AI readiness foundations.</p>"
+         },
+         {
+          "_id": "34059f5",
+          "tab_title": "Is there a cost or obligation?",
+          "tab_content": "<p>No. There is no pitch deck, no obligation, and no generic discovery script: just a focused architectural lens.</p>"
+         },
+         {
+          "_id": "38a6109",
+          "tab_title": "What happens after I submit the form?",
+          "tab_content": "<p>We send you an email or propose a meeting, review your environment and business context together, then discuss structure, predictability, and next steps.</p>"
+         },
+         {
+          "_id": "80ccb74",
+          "tab_title": "Can I contact Simpliigence directly?",
+          "tab_content": "<p>Yes. Call +1 (973) 218-4840 (USA) or +1 (548) 325-8910 (CA), email bydesign@simpliigence.com, or write to our leadership directly.</p>"
+         }
+        ],
+        "faq_schema": "yes",
+        "title_html_tag": "h3",
+        "icon_align": "right",
+        "selected_icon": {
+         "value": "fas fa-plus",
+         "library": "fa-solid"
+        },
+        "selected_active_icon": {
+         "value": "fas fa-minus",
+         "library": "fa-solid"
+        },
+        "_css_classes": "faq-acc"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

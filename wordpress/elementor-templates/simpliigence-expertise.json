@@ -1,0 +1,595 @@
+{
+ "version": "0.4",
+ "title": "Simpliigence – Expertise",
+ "type": "page",
+ "page_settings": {
+  "template": "elementor_header_footer",
+  "hide_title": "yes"
+ },
+ "content": [
+  {
+   "id": "19d7dfa",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx phero",
+    "html_tag": "section",
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "beee188",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class=\"ph-sky\" aria-hidden=\"true\"><span class=\"ph-glow\"></span></div>",
+      "_title": "Sky"
+     },
+     "elements": []
+    },
+    {
+     "id": "0b0acd9",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap ph-in"
+     },
+     "elements": [
+      {
+       "id": "19a0c9b",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><span aria-current=\"page\">Expertise</span></li></ol></nav>",
+        "_title": "Breadcrumbs"
+       },
+       "elements": []
+      },
+      {
+       "id": "f6ab766",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Demand more from your Salesforce industry solutions partner.",
+        "header_size": "p",
+        "_css_classes": "eyebrow tx"
+       },
+       "elements": []
+      },
+      {
+       "id": "29c14bd",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Real Expertise Transforms Businesses.",
+        "header_size": "h1",
+        "_css_classes": "ph-h1"
+       },
+       "elements": []
+      },
+      {
+       "id": "5d4f7c9",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Architecting competitive advantage through strategic innovation, creativity &amp; implementation is what sets you up for success.</p>",
+        "_css_classes": "ph-lede"
+       },
+       "elements": []
+      },
+      {
+       "id": "d41c907",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>From Salesforce for construction to Salesforce manufacturing solutions and Salesforce financial services consulting, our cross-industry expertise means we understand your business before we touch your platform. Our Salesforce industry solutions are built around the workflows, compliance requirements, and KPIs that matter most in your sector — including Salesforce revenue cloud consulting for growth-stage and enterprise organizations alike.</p>",
+        "_css_classes": "ph-more"
+       },
+       "elements": []
+      },
+      {
+       "id": "479cae5",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"ctas\"><a class=\"btn btn-primary btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a></div>",
+        "_title": "Buttons"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e6d10a9",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Services"
+   },
+   "elements": [
+    {
+     "id": "409764b",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "9b80da4",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "040662d",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "867a237",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Categories",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "a9be307",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Salesforce Services, <em>By Design</em>",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "275d6b9",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"cards cols-4\"><a class=\"card card-link\" href=\"/expertise/enterprise-by-design/\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-globe\"/></svg></span><h3>Enterprise By Design</h3><span class=\"link\">Learn more <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"card card-link\" href=\"/expertise/concierge-by-design/\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-headset\"/></svg></span><h3>Concierge By Design</h3><span class=\"link\">Learn more <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"card card-link\" href=\"/expertise/salesforce-by-design/\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-cloud\"/></svg></span><h3>Salesforce By Design</h3><span class=\"link\">Learn more <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"card card-link\" href=\"/expertise/placement-by-design/\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg></span><h3>Placement By Design</h3><span class=\"link\">Learn more <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a></div>",
+        "_title": "Service cards"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "688fd8d",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec sec-alt",
+    "html_tag": "section",
+    "_title": "Offices"
+   },
+   "elements": [
+    {
+     "id": "647477d",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "4b9cd3a",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "a74ded3",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "3d3df36",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Global delivery",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "18abfe3",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Where our teams work",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "099bb06",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"offices\">\n<figure class=\"map\"><img src=\"/wp-content/plugins/simpliigence-by-design/assets/img/world-dots.svg\" alt=\"Map of Simpliigence delivery regions\" width=\"1000\" height=\"500\" loading=\"lazy\">\n<span class=\"pin p-na\" aria-hidden=\"true\"></span><span class=\"pin p-eu\" aria-hidden=\"true\"></span><span class=\"pin p-in\" aria-hidden=\"true\"></span></figure>\n<div class=\"office-list\">\n<article class=\"office\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-pin\"/></svg></span><div><h3>North America Operations</h3><p>Strategic consulting, stakeholder management, and executive alignment</p></div></article>\n<article class=\"office\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-pin\"/></svg></span><div><h3>India Development Centers</h3><p>Technical delivery, custom development, and quality assurance</p></div></article>\n<article class=\"office\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-pin\"/></svg></span><div><h3>European Support</h3><p>Strategic consulting, concierge support, enterprise solutions</p></div></article>\n</div></div>",
+        "_title": "Map + offices"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9e7a4dd",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Salesforce Economy Leadership"
+   },
+   "elements": [
+    {
+     "id": "8b07435",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "e789401",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "b2b52ba",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "19b100f",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Salesforce Economy Leadership",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "1471123",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>We do more than utilize Salesforce; we define its possibilities — from Salesforce revenue cloud consulting to AI, integration, and industry-specific delivery across construction, manufacturing, and financial services.</p>",
+            "_css_classes": "sec-intro"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "9c3c46c",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"cards cols-4\"><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-flex\"/></svg></span><h3>Dynamic Resource Model</h3><p>Strategic talent placement ensuring rapid delivery and sustained growth.</p></article><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg></span><h3>Experienced</h3><p>Over 125 global professionals from various fields of expertise.</p></article><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-scale\"/></svg></span><h3>Scalable</h3><p>We've helped Enterprises ramp from 20 to 100+ resources in six months.</p></article><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg></span><h3>Flexible Engagement</h3><p>Dedicated teams &amp; packaged solutions aligned to your business needs.</p></article></div>",
+        "_title": "Cards"
+       },
+       "elements": []
+      },
+      {
+       "id": "6f75314",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"lists cols-3\"><article class=\"list-card\"><h3>Industries</h3><ul class=\"checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Salesforce for Construction</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Salesforce Manufacturing Solutions</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Salesforce Financial Services Consulting</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>SaaS &amp; Technology</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Non-Profit</span></li></ul></article><article class=\"list-card\"><h3>Clouds</h3><ul class=\"checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Sales</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Service</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Marketing</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Field Service</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Revenue Cloud (CPQ) — Salesforce Revenue Cloud Consulting</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>MuleSoft</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Slack</span></li></ul></article><article class=\"list-card\"><h3>Capabilities</h3><ul class=\"checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Integration, data migration, devOps</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>AI &amp; Automation (Agentforce)</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Governance &amp; Security</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Document Generation</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Platform Audit</span></li></ul></article></div>",
+        "_title": "Industries, clouds, capabilities"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "52dc93f",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec faq",
+    "html_tag": "section",
+    "_title": "FAQ"
+   },
+   "elements": [
+    {
+     "id": "971689b",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap faq-in"
+     },
+     "elements": [
+      {
+       "id": "b5a8f17",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx faq-head"
+       },
+       "elements": [
+        {
+         "id": "1600193",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "FAQ",
+          "header_size": "p",
+          "_css_classes": "eyebrow tx"
+         },
+         "elements": []
+        },
+        {
+         "id": "42ccccc",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Frequently Asked Questions",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "215e552",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "799497e",
+       "elType": "widget",
+       "widgetType": "accordion",
+       "settings": {
+        "tabs": [
+         {
+          "_id": "cd2f7a5",
+          "tab_title": "Which industries does Simpliigence work with?",
+          "tab_content": "<p>Construction, manufacturing, financial services, SaaS &amp; technology, and non-profit organizations.</p>"
+         },
+         {
+          "_id": "72b133f",
+          "tab_title": "Which Salesforce clouds does Simpliigence implement?",
+          "tab_content": "<p>Sales, Service, Marketing, Field Service, Revenue Cloud (CPQ), MuleSoft, and Slack.</p>"
+         },
+         {
+          "_id": "fee540d",
+          "tab_title": "How quickly can Simpliigence scale a team?",
+          "tab_content": "<p>We've helped enterprises ramp from 20 to 100+ resources in six months, backed by over 125 global professionals.</p>"
+         },
+         {
+          "_id": "2c53d89",
+          "tab_title": "Where are Simpliigence delivery teams?",
+          "tab_content": "<p>North America operations lead strategic consulting and executive alignment, India development centers handle technical delivery and quality assurance, and European support covers consulting, concierge support, and enterprise solutions.</p>"
+         }
+        ],
+        "faq_schema": "yes",
+        "title_html_tag": "h3",
+        "icon_align": "right",
+        "selected_icon": {
+         "value": "fas fa-plus",
+         "library": "fa-solid"
+        },
+        "selected_active_icon": {
+         "value": "fas fa-minus",
+         "library": "fa-solid"
+        },
+        "_css_classes": "faq-acc"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3511416",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec cta-sec",
+    "html_tag": "section",
+    "_title": "Call to action"
+   },
+   "elements": [
+    {
+     "id": "78e4593",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "da923b0",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx cta"
+       },
+       "elements": [
+        {
+         "id": "8e69bab",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<svg class=\"cta-cloud\" aria-hidden=\"true\"><use href=\"#i-cloudfill\"/></svg>",
+          "_title": "Cloud"
+         },
+         "elements": []
+        },
+        {
+         "id": "0224463",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Build What Matters, By Design.",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "c6054ed",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-gold btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d73daf2",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec ins-strip",
+    "html_tag": "section",
+    "_title": "Articles"
+   },
+   "elements": [
+    {
+     "id": "aac7053",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "ea45b16",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "4569e66",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "d082d49",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Browse Our Articles",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "6578cef",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/insights/\">All Insights <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Link"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "fc71db3",
+       "elType": "widget",
+       "widgetType": "shortcode",
+       "settings": {
+        "shortcode": "[sbd_insights layout=\"cards\" count=\"3\"]"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

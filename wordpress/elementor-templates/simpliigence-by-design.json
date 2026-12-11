@@ -1,0 +1,463 @@
+{
+ "version": "0.4",
+ "title": "Simpliigence – Simpliigence By Design",
+ "type": "page",
+ "page_settings": {
+  "template": "elementor_header_footer",
+  "hide_title": "yes"
+ },
+ "content": [
+  {
+   "id": "0120138",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx phero",
+    "html_tag": "section",
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "d305210",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class=\"ph-sky\" aria-hidden=\"true\"><span class=\"ph-glow\"></span></div>",
+      "_title": "Sky"
+     },
+     "elements": []
+    },
+    {
+     "id": "8502763",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap ph-in"
+     },
+     "elements": [
+      {
+       "id": "f6a4706",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><span aria-current=\"page\">Simpliigence By Design</span></li></ol></nav>",
+        "_title": "Breadcrumbs"
+       },
+       "elements": []
+      },
+      {
+       "id": "8d801b8",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Salesforce Accredited Partner",
+        "header_size": "p",
+        "_css_classes": "eyebrow tx"
+       },
+       "elements": []
+      },
+      {
+       "id": "8d8a60e",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "“By Design” is our promise",
+        "header_size": "h1",
+        "_css_classes": "ph-h1"
+       },
+       "elements": []
+      },
+      {
+       "id": "49e7a43",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Every engagement is intentional, tailored, and built to deliver speed, direction, and results.</p>",
+        "_css_classes": "ph-lede"
+       },
+       "elements": []
+      },
+      {
+       "id": "a4142cb",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"ctas\"><a class=\"btn btn-primary btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a></div>",
+        "_title": "Buttons"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7183f94",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Our Philosophy"
+   },
+   "elements": [
+    {
+     "id": "757f5e5",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "7d71dbb",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "a0f4e74",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "29dd9c6",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Our Philosophy",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "576e69d",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"pillars\"><article class=\"pillar\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-layers\"/></svg></span><h3>Architecture First</h3></article><article class=\"pillar\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-bolt\"/></svg></span><h3>Innovation at heart</h3></article><article class=\"pillar\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-scale\"/></svg></span><h3>Scalable, simple, future-ready</h3></article></div>",
+        "_title": "Pillars"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "922e00e",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec bydesign",
+    "html_tag": "section",
+    "_title": "Intentional architecture"
+   },
+   "elements": [
+    {
+     "id": "c673f4b",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap bd-split"
+     },
+     "elements": [
+      {
+       "id": "732a725",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "We believe in intentional architecture. <em>Simplicity doesn't mean sacrificing sophistication. It means choosing tools that offer power and clarity.</em>",
+        "header_size": "h2"
+       },
+       "elements": []
+      },
+      {
+       "id": "6dc8930",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx bd-list"
+       },
+       "elements": [
+        {
+         "id": "e46fda7",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Our design-first mindset ensures every Salesforce build",
+          "header_size": "h3",
+          "_css_classes": "bd-label tx"
+         },
+         "elements": []
+        },
+        {
+         "id": "63c694a",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<ul class=\"checks\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Uses configuration before code</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Aligns with Salesforce-native capabilities</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Minimizes friction and redundancy</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Tailored to the dynamics of your business</span></li></ul>",
+          "_title": "List"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "614493e",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "By Design Offerings"
+   },
+   "elements": [
+    {
+     "id": "d0122b1",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "ea0ff70",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "3b56336",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "677cae7",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "“By Design” Offerings",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "b00c739",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"cards cols-4\"><a class=\"card card-link\" href=\"/expertise/enterprise-by-design/\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-globe\"/></svg></span><h3>Enterprise by Design</h3><p>Strategic transformation for complex organizations</p><span class=\"link\">Read More<span class=\"screen-reader-text\"> about Enterprise by Design</span> <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"card card-link\" href=\"/expertise/concierge-by-design/\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-headset\"/></svg></span><h3>Concierge by Design</h3><p>Agile support for growing teams (Packaged + Concierge)</p><span class=\"link\">Read More<span class=\"screen-reader-text\"> about Concierge by Design</span> <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"card card-link\" href=\"/expertise/placement-by-design/\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg></span><h3>Placement by Design</h3><p>Strategic staffing + Solutions</p><span class=\"link\">Read More<span class=\"screen-reader-text\"> about Placement by Design</span> <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"card card-link\" href=\"/expertise/salesforce-by-design/\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-cloud\"/></svg></span><h3>Salesforce by Design</h3><p>Full-lifecycle services</p><span class=\"link\">Read More<span class=\"screen-reader-text\"> about Salesforce by Design</span> <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a></div>",
+        "_title": "Offerings"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0ecc298",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec faq",
+    "html_tag": "section",
+    "_title": "FAQ"
+   },
+   "elements": [
+    {
+     "id": "d4d3d17",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap faq-in"
+     },
+     "elements": [
+      {
+       "id": "53f0093",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx faq-head"
+       },
+       "elements": [
+        {
+         "id": "9bacd73",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "FAQ",
+          "header_size": "p",
+          "_css_classes": "eyebrow tx"
+         },
+         "elements": []
+        },
+        {
+         "id": "8222538",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Frequently Asked Questions",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "ac6cb01",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "7b5f691",
+       "elType": "widget",
+       "widgetType": "accordion",
+       "settings": {
+        "tabs": [
+         {
+          "_id": "c93f836",
+          "tab_title": "What does “By Design” mean at Simpliigence?",
+          "tab_content": "<p>It is our promise that every engagement is intentional, tailored, and built to deliver speed, direction, and results.</p>"
+         },
+         {
+          "_id": "3cc2bc5",
+          "tab_title": "What is a design-first Salesforce build?",
+          "tab_content": "<p>A build that uses configuration before code, aligns with Salesforce-native capabilities, minimizes friction and redundancy, and is tailored to the dynamics of your business.</p>"
+         },
+         {
+          "_id": "ce42d79",
+          "tab_title": "Which By Design offerings are available?",
+          "tab_content": "<p>Enterprise by Design for complex organizations, Concierge by Design for growing teams, Placement by Design for strategic staffing, and Salesforce by Design for full-lifecycle services.</p>"
+         }
+        ],
+        "faq_schema": "yes",
+        "title_html_tag": "h3",
+        "icon_align": "right",
+        "selected_icon": {
+         "value": "fas fa-plus",
+         "library": "fa-solid"
+        },
+        "selected_active_icon": {
+         "value": "fas fa-minus",
+         "library": "fa-solid"
+        },
+        "_css_classes": "faq-acc"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d23964f",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec cta-sec",
+    "html_tag": "section",
+    "_title": "Call to action"
+   },
+   "elements": [
+    {
+     "id": "4bc594e",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "a064fda",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx cta"
+       },
+       "elements": [
+        {
+         "id": "cf4fda8",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<svg class=\"cta-cloud\" aria-hidden=\"true\"><use href=\"#i-cloudfill\"/></svg>",
+          "_title": "Cloud"
+         },
+         "elements": []
+        },
+        {
+         "id": "3467c30",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Build What Matters, By Design.",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "fdb7199",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-gold btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,632 @@
+{
+ "content": [
+  {
+   "id": "5187390",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx phero",
+    "html_tag": "section",
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "df8f40c",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class=\"ph-sky\" aria-hidden=\"true\"><span class=\"ph-glow\"></span></div>",
+      "_title": "Sky"
+     },
+     "elements": []
+    },
+    {
+     "id": "14e3fd1",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap ph-in"
+     },
+     "elements": [
+      {
+       "id": "6b36197",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<nav class=\"crumbs\" aria-label=\"Breadcrumb\"><ol><li><a href=\"/\">Home</a></li><li><a href=\"/expertise/\">Expertise</a></li><li><span aria-current=\"page\">Enterprise By Design</span></li></ol></nav>",
+        "_title": "Breadcrumbs"
+       },
+       "elements": []
+      },
+      {
+       "id": "9c38382",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Enterprise By Design",
+        "header_size": "p",
+        "_css_classes": "eyebrow tx"
+       },
+       "elements": []
+      },
+      {
+       "id": "e89c20d",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Scaling Salesforce Across the Enterprise <em>Enterprise Salesforce Consulting for Global Organizations</em>",
+        "header_size": "h1",
+        "_css_classes": "ph-h1"
+       },
+       "elements": []
+      },
+      {
+       "id": "5000643",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>For global organizations driving Salesforce digital transformation and Salesforce system AI modernization at scale.</p>",
+        "_css_classes": "ph-lede"
+       },
+       "elements": []
+      },
+      {
+       "id": "2886901",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"ctas\"><a class=\"btn btn-primary btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a><a class=\"btn btn-ghost btn-lg\" href=\"/wp-content/uploads/2026/05/Enterprise-Services.pdf\" download>Download PDF <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-download\"/></svg></a></div>",
+        "_title": "Buttons"
+       },
+       "elements": []
+      },
+      {
+       "id": "7a0e61e",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<nav class=\"svc-chips\" aria-label=\"By Design services\"><a href=\"/expertise/enterprise-by-design/\" aria-current=page><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-globe\"/></svg>Enterprise By Design</a><a href=\"/expertise/concierge-by-design/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-headset\"/></svg>Concierge By Design</a><a href=\"/expertise/salesforce-by-design/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-cloud\"/></svg>Salesforce By Design</a><a href=\"/expertise/placement-by-design/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg>Placement By Design</a></nav>",
+        "_title": "Service links"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb2deb1",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec",
+    "html_tag": "section",
+    "_title": "Our Approach"
+   },
+   "elements": [
+    {
+     "id": "dd98e5c",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "1ec8f31",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "82b8308",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "012237c",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Our Approach",
+            "header_size": "p",
+            "_css_classes": "eyebrow tx"
+           },
+           "elements": []
+          },
+          {
+           "id": "e039567",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Engagement models",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "8faf5fa",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Flexible enterprise Salesforce consulting engagement models designed to provide the right expertise, exactly when you need it — from Salesforce digital transformation strategy to full Salesforce system modernization.</p>",
+            "_css_classes": "sec-intro"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "9e1f2cc",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"cards cols-3\"><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-bolt\"/></svg></span><h3>Fractional Project Support</h3><p>Access on-demand expertise for specific projects, ensuring high-quality results without the need for full-time commitment.</p></article><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-users\"/></svg></span><h3>Strategic Placement</h3><p>Provide specialized talent as needed, ensuring the right resources are in place to meet project requirements.</p></article><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-target\"/></svg></span><h3>Solution Studio</h3><p>Free consulting for Proof of Concept (PoC) creation, reducing risks, and testing solutions before full-scale implementation.</p></article><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-badge\"/></svg></span><h3>COE Model</h3><p>Co-create a center of excellence to drive long-term, sustainable innovation within your organization.</p></article><article class=\"card\"><span class=\"mi\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-flow\"/></svg></span><h3>BOT (Build-Operate-Transfer) Model</h3><p>We build, operate, and seamlessly transfer fully operational teams for you to own and run.</p></article></div>",
+        "_title": "Cards"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f68b3de",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec steps-sec",
+    "html_tag": "section",
+    "_title": "How it Works"
+   },
+   "elements": [
+    {
+     "id": "7418750",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "f372e89",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "6742d30",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "a1cfbfc",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "How it Works",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "6aee02c",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<ol class=\"steps\"><li><span class=\"st-n\">01</span><h3>Health Check</h3><p>Digital audit of your platform</p></li><li><span class=\"st-n\">02</span><h3>Onboarding</h3><p>Dedicated account manager + delivery team</p></li><li><span class=\"st-n\">03</span><h3>Kick-Off</h3><p>Stabilize and capture quick wins</p></li><li><span class=\"st-n\">04</span><h3>Ongoing Support</h3><p>Continuous fixes, upgrades &amp; advice</p></li><li><span class=\"st-n\">05</span><h3>Simple Billing</h3><p>Clear reporting and monthly invoicing</p></li></ol>",
+        "_title": "Steps"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b557dba",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec usecases",
+    "html_tag": "section",
+    "_title": "Use Cases"
+   },
+   "elements": [
+    {
+     "id": "baf0b03",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap split"
+     },
+     "elements": [
+      {
+       "id": "75bfd3a",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx split-main"
+       },
+       "elements": [
+        {
+         "id": "711bae7",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Use Cases",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "9c754e7",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<ul class=\"checks cols-2\"><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Enterprise architecture solutioning</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Global Salesforce rollout planning</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Salesforce data governance and center of excellence setup</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Multi-org consolidation, architecture, and Salesforce AI readiness</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Compliance and security alignment</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Integration strategy (ERP, CPQ, marketing systems)</span></li><li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg><span>Salesforce performance optimization at scale</span></li></ul>",
+          "_title": "Use cases list"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "0a447ca",
+       "elType": "widget",
+       "widgetType": "shortcode",
+       "settings": {
+        "shortcode": "[sbd_contact_card pdf=\"/wp-content/uploads/2026/05/Enterprise-Services.pdf\" pdf_title=\"Enterprise Services PDF\"]",
+        "_css_classes": "split-side"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f430d68",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec sec-alt",
+    "html_tag": "section",
+    "_title": "Technical Capabilities"
+   },
+   "elements": [
+    {
+     "id": "5a4bd3d",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "3954cd5",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "06b4241",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "84a671a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Technical Capabilities",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "871a065",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class=\"capgrid\"><div class=\"cap\"><p class=\"cap-h\">Enterprise Applications</p><ul class=\"tags\"><li>Salesforce</li><li>ServiceNow</li><li>Zoho</li><li>HubSpot</li><li>Sitecore</li></ul></div><div class=\"cap\"><p class=\"cap-h\">ERP</p><ul class=\"tags\"><li>SAP</li><li>Oracle</li><li>Microsoft Dynamics</li><li>Sage</li></ul></div><div class=\"cap\"><p class=\"cap-h\">Engineering Platforms</p><ul class=\"tags\"><li>GitHub</li><li>Java</li><li>AWS</li><li>Azure</li></ul></div><div class=\"cap\"><p class=\"cap-h\">Data &amp; AI</p><ul class=\"tags\"><li>UiPath</li><li>Databricks</li><li>Lambda</li><li>Power BI</li><li>Snowflake</li></ul></div></div>",
+        "_title": "Capabilities"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2046dc",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec faq",
+    "html_tag": "section",
+    "_title": "FAQ"
+   },
+   "elements": [
+    {
+     "id": "e4189da",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap faq-in"
+     },
+     "elements": [
+      {
+       "id": "65644f8",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx faq-head"
+       },
+       "elements": [
+        {
+         "id": "f0f5d1d",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "FAQ",
+          "header_size": "p",
+          "_css_classes": "eyebrow tx"
+         },
+         "elements": []
+        },
+        {
+         "id": "75da706",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Frequently Asked Questions",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "986c1c3",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "9b4bd11",
+       "elType": "widget",
+       "widgetType": "accordion",
+       "settings": {
+        "tabs": [
+         {
+          "_id": "bcd4315",
+          "tab_title": "What is Enterprise By Design?",
+          "tab_content": "<p>Enterprise By Design is Simpliigence’s enterprise Salesforce consulting model for global organizations driving Salesforce digital transformation and system modernization at scale.</p>"
+         },
+         {
+          "_id": "00e1e1e",
+          "tab_title": "Which engagement models are available?",
+          "tab_content": "<p>Fractional Project Support, Strategic Placement, Solution Studio (free Proof of Concept consulting), a co-created Center of Excellence (COE) model, and Build-Operate-Transfer (BOT) teams.</p>"
+         },
+         {
+          "_id": "735a877",
+          "tab_title": "Can Simpliigence build a Proof of Concept before full implementation?",
+          "tab_content": "<p>Yes. Solution Studio provides free consulting for Proof of Concept (PoC) creation, so you can reduce risk and test solutions before full-scale implementation.</p>"
+         },
+         {
+          "_id": "4c50231",
+          "tab_title": "Which systems does Simpliigence integrate with Salesforce?",
+          "tab_content": "<p>Enterprise applications such as ServiceNow, Zoho, HubSpot and Sitecore; ERPs such as SAP, Oracle, Microsoft Dynamics and Sage; and data and AI platforms such as Databricks, Power BI and Snowflake.</p>"
+         }
+        ],
+        "faq_schema": "yes",
+        "title_html_tag": "h3",
+        "icon_align": "right",
+        "selected_icon": {
+         "value": "fas fa-plus",
+         "library": "fa-solid"
+        },
+        "selected_active_icon": {
+         "value": "fas fa-minus",
+         "library": "fa-solid"
+        },
+        "_css_classes": "faq-acc"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e489a2f",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec cta-sec",
+    "html_tag": "section",
+    "_title": "Call to action"
+   },
+   "elements": [
+    {
+     "id": "28527e9",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "29eaa92",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx cta"
+       },
+       "elements": [
+        {
+         "id": "77a78d9",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<svg class=\"cta-cloud\" aria-hidden=\"true\"><use href=\"#i-cloudfill\"/></svg>",
+          "_title": "Cloud"
+         },
+         "elements": []
+        },
+        {
+         "id": "1aa0b67",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Build What Matters, By Design.",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "6773642",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-gold btn-lg\" href=\"/talk-to-a-solution-architect/\">Talk to a Solution Architect <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Button"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2c90ab",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "css_classes": "sbx sec ins-strip",
+    "html_tag": "section",
+    "_title": "Articles"
+   },
+   "elements": [
+    {
+     "id": "24d298d",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "css_classes": "sbx wrap"
+     },
+     "elements": [
+      {
+       "id": "6d02faa",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "css_classes": "sbx sec-head"
+       },
+       "elements": [
+        {
+         "id": "f671311",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "sbx sh-copy"
+         },
+         "elements": [
+          {
+           "id": "dc36cb8",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Browse Our Articles",
+            "header_size": "h2"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "b3a0235",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<a class=\"btn btn-ghost btn-md\" href=\"/insights/\">All Insights <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></a>",
+          "_title": "Link"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "c926926",
+       "elType": "widget",
+       "widgetType": "shortcode",
+       "settings": {
+        "shortcode": "[sbd_insights layout=\"cards\" count=\"3\"]"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
